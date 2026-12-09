@@ -1,6 +1,6 @@
 ---
 title: "Acer Aspire 5 vs IdeaPad Slim 3 15 — Kamera Mana yang Lebih Bagus?"
-date: 2026-12-10T08:05:00+07:00
+date: 2026-12-10T00:37:00+07:00
 kategori: "kamera"
 produk_a: "Acer Aspire 5"
 produk_b: "IdeaPad Slim 3 15"

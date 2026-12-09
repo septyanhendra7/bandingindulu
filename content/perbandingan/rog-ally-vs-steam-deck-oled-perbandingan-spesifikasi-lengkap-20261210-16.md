@@ -1,6 +1,6 @@
 ---
 title: "ROG Ally vs Steam Deck OLED — Perbandingan Spesifikasi Lengkap"
-date: 2026-12-10T08:05:00+07:00
+date: 2026-12-10T00:31:00+07:00
 kategori: "spesifikasi lengkap"
 produk_a: "ROG Ally"
 produk_b: "Steam Deck OLED"

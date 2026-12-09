@@ -1,6 +1,6 @@
 ---
 title: "Galaxy Watch8 vs Watch8 Classic — Baterai Mana yang Lebih Awet?"
-date: 2026-12-10T08:05:00+07:00
+date: 2026-12-10T00:14:00+07:00
 kategori: "baterai & daya tahan"
 produk_a: "Galaxy Watch8"
 produk_b: "Watch8 Classic"

@@ -1,6 +1,6 @@
 ---
 title: "POCO M7 Pro 5G vs Redmi 15 5G — Baterai Mana yang Lebih Awet?"
-date: 2026-12-10T08:05:00+07:00
+date: 2026-12-10T00:39:00+07:00
 kategori: "baterai & daya tahan"
 produk_a: "POCO M7 Pro 5G"
 produk_b: "Redmi 15 5G"

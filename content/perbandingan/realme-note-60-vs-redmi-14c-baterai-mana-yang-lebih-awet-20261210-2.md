@@ -1,6 +1,6 @@
 ---
 title: "realme Note 60 vs Redmi 14C — Baterai Mana yang Lebih Awet?"
-date: 2026-12-10T08:05:00+07:00
+date: 2026-12-10T00:02:00+07:00
 kategori: "baterai & daya tahan"
 produk_a: "realme Note 60"
 produk_b: "Redmi 14C"

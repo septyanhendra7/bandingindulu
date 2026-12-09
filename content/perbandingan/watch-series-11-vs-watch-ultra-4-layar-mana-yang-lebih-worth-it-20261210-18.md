@@ -1,6 +1,6 @@
 ---
 title: "Watch Series 11 vs Watch Ultra 4 — Layar Mana yang Lebih Worth It?"
-date: 2026-12-10T08:05:00+07:00
+date: 2026-12-10T00:35:00+07:00
 kategori: "layar & display"
 produk_a: "Watch Series 11"
 produk_b: "Watch Ultra 4"

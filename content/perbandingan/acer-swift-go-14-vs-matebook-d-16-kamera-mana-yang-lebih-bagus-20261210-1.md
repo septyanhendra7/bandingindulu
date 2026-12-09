@@ -1,6 +1,6 @@
 ---
 title: "Acer Swift Go 14 vs MateBook D 16 — Kamera Mana yang Lebih Bagus?"
-date: 2026-12-10T08:05:00+07:00
+date: 2026-12-10T00:00:00+07:00
 kategori: "kamera"
 produk_a: "Acer Swift Go 14"
 produk_b: "MateBook D 16"

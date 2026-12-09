@@ -1,6 +1,6 @@
 ---
 title: "iPad 11 vs Xiaomi Pad 7 — Mana yang Lebih Worth Dibeli?"
-date: 2026-12-10T08:05:00+07:00
+date: 2026-12-10T00:33:00+07:00
 kategori: "value & harga"
 produk_a: "iPad 11"
 produk_b: "Xiaomi Pad 7"

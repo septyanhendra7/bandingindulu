@@ -1,6 +1,6 @@
 ---
 title: "realme GT 7 vs iPhone 17 — Perbandingan Spesifikasi Lengkap"
-date: 2026-12-10T08:05:00+07:00
+date: 2026-12-10T00:18:00+07:00
 kategori: "spesifikasi lengkap"
 produk_a: "realme GT 7"
 produk_b: "iPhone 17"

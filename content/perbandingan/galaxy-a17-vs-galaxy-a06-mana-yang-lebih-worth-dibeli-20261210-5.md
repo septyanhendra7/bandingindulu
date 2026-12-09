@@ -1,6 +1,6 @@
 ---
 title: "Galaxy A17 vs Galaxy A06 — Mana yang Lebih Worth Dibeli?"
-date: 2026-12-10T08:05:00+07:00
+date: 2026-12-10T00:08:00+07:00
 kategori: "value & harga"
 produk_a: "Galaxy A17"
 produk_b: "Galaxy A06"

@@ -1,6 +1,6 @@
 ---
 title: "IdeaPad Slim 5 16 vs Acer Aspire 5 — Mana yang Lebih Worth Dibeli?"
-date: 2026-12-10T08:05:00+07:00
+date: 2026-12-10T00:21:00+07:00
 kategori: "value & harga"
 produk_a: "IdeaPad Slim 5 16"
 produk_b: "Acer Aspire 5"

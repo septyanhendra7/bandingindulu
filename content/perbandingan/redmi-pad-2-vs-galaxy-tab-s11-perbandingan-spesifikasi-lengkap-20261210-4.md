@@ -1,6 +1,6 @@
 ---
 title: "Redmi Pad 2 vs Galaxy Tab S11 — Perbandingan Spesifikasi Lengkap"
-date: 2026-12-10T08:05:00+07:00
+date: 2026-12-10T00:06:00+07:00
 kategori: "spesifikasi lengkap"
 produk_a: "Redmi Pad 2"
 produk_b: "Galaxy Tab S11"

@@ -1,6 +1,6 @@
 ---
 title: "Infinix Hot 60 vs Tecno Spark 40C — Layar Mana yang Lebih Worth It?"
-date: 2026-12-10T08:05:00+07:00
+date: 2026-12-10T00:23:00+07:00
 kategori: "layar & display"
 produk_a: "Infinix Hot 60"
 produk_b: "Tecno Spark 40C"

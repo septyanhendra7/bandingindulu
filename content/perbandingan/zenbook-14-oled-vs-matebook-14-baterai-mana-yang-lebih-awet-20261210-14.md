@@ -1,6 +1,6 @@
 ---
 title: "Zenbook 14 OLED vs MateBook 14 — Baterai Mana yang Lebih Awet?"
-date: 2026-12-10T08:05:00+07:00
+date: 2026-12-10T00:27:00+07:00
 kategori: "baterai & daya tahan"
 produk_a: "Zenbook 14 OLED"
 produk_b: "MateBook 14"

@@ -1,6 +1,6 @@
 ---
 title: "Infinix Hot 60 vs Redmi 14C — Kamera Mana yang Lebih Bagus?"
-date: 2026-12-10T08:05:00+07:00
+date: 2026-12-10T00:12:00+07:00
 kategori: "kamera"
 produk_a: "Infinix Hot 60"
 produk_b: "Redmi 14C"

@@ -1,6 +1,6 @@
 ---
 title: "HP 15 vs IdeaPad Slim 3 15 — Layar Mana yang Lebih Worth It?"
-date: 2026-12-10T08:05:00+07:00
+date: 2026-12-10T00:10:00+07:00
 kategori: "layar & display"
 produk_a: "HP 15"
 produk_b: "IdeaPad Slim 3 15"

@@ -1,6 +1,6 @@
 ---
 title: "Galaxy Tab S11 vs Xiaomi Pad 7 — Mana yang Performanya Lebih Kencang?"
-date: 2026-12-10T08:05:00+07:00
+date: 2026-12-10T00:16:00+07:00
 kategori: "performa & chipset"
 produk_a: "Galaxy Tab S11"
 produk_b: "Xiaomi Pad 7"

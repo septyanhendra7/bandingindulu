@@ -1,6 +1,6 @@
 ---
 title: "Redmi Note 14 5G vs Redmi Note 15 Pro+ — Mana yang Performanya Lebih Kencang?"
-date: 2026-12-10T08:05:00+07:00
+date: 2026-12-10T00:29:00+07:00
 kategori: "performa & chipset"
 produk_a: "Redmi Note 14 5G"
 produk_b: "Redmi Note 15 Pro+"

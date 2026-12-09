@@ -1,6 +1,6 @@
 ---
 title: "Soundcore Liberty 5 vs Galaxy Buds3 — Mana yang Performanya Lebih Kencang?"
-date: 2026-12-10T08:05:00+07:00
+date: 2026-12-10T00:04:00+07:00
 kategori: "performa & chipset"
 produk_a: "Soundcore Liberty 5"
 produk_b: "Galaxy Buds3"
