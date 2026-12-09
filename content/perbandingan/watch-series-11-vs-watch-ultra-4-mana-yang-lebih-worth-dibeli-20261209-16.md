@@ -1,6 +1,6 @@
 ---
 title: "Watch Series 11 vs Watch Ultra 4 — Mana yang Lebih Worth Dibeli?"
-date: 2026-12-09T12:33:00+07:00
+date: 2026-12-09T14:04:00+07:00
 kategori: "value & harga"
 produk_a: "Watch Series 11"
 produk_b: "Watch Ultra 4"

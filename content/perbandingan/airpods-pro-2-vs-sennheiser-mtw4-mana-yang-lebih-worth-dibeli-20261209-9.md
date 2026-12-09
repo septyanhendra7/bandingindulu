@@ -1,6 +1,6 @@
 ---
 title: "AirPods Pro 2 vs Sennheiser MTW4 — Mana yang Lebih Worth Dibeli?"
-date: 2026-12-09T14:07:00+07:00
+date: 2026-12-09T11:21:00+07:00
 kategori: "value & harga"
 produk_a: "AirPods Pro 2"
 produk_b: "Sennheiser MTW4"

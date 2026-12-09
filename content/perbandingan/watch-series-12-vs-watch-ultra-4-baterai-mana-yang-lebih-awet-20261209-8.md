@@ -1,6 +1,6 @@
 ---
 title: "Watch Series 12 vs Watch Ultra 4 — Baterai Mana yang Lebih Awet?"
-date: 2026-12-09T13:42:00+07:00
+date: 2026-12-09T10:52:00+07:00
 kategori: "baterai & daya tahan"
 produk_a: "Watch Series 12"
 produk_b: "Watch Ultra 4"

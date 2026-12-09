@@ -1,6 +1,6 @@
 ---
 title: "ROG Ally vs Steam Deck OLED — Mana yang Performanya Lebih Kencang?"
-date: 2026-12-09T10:07:00+07:00
+date: 2026-12-09T13:15:00+07:00
 kategori: "performa & chipset"
 produk_a: "ROG Ally"
 produk_b: "Steam Deck OLED"

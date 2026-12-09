@@ -1,6 +1,6 @@
 ---
 title: "POCO M7 Pro 5G vs Redmi 15 5G — Kamera Mana yang Lebih Bagus?"
-date: 2026-12-09T13:55:00+07:00
+date: 2026-12-09T14:47:00+07:00
 kategori: "kamera"
 produk_a: "POCO M7 Pro 5G"
 produk_b: "Redmi 15 5G"

@@ -1,6 +1,6 @@
 ---
 title: "iPad 11 vs Xiaomi Pad 7 — Perbandingan Spesifikasi Lengkap"
-date: 2026-12-09T11:18:00+07:00
+date: 2026-12-09T13:31:00+07:00
 kategori: "spesifikasi lengkap"
 produk_a: "iPad 11"
 produk_b: "Xiaomi Pad 7"

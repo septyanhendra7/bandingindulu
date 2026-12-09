@@ -1,6 +1,6 @@
 ---
 title: "Infinix Hot 60 vs Tecno Spark 40C — Mana yang Lebih Worth Dibeli?"
-date: 2026-12-09T08:18:00+07:00
+date: 2026-12-09T11:37:00+07:00
 kategori: "value & harga"
 produk_a: "Infinix Hot 60"
 produk_b: "Tecno Spark 40C"

@@ -1,6 +1,6 @@
 ---
 title: "Zenbook 14 OLED vs MateBook 14 — Kamera Mana yang Lebih Bagus?"
-date: 2026-12-09T09:42:00+07:00
+date: 2026-12-09T12:32:00+07:00
 kategori: "kamera"
 produk_a: "Zenbook 14 OLED"
 produk_b: "MateBook 14"

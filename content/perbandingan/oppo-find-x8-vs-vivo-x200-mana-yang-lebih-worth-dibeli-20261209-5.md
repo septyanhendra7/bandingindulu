@@ -1,6 +1,6 @@
 ---
 title: "OPPO Find X8 vs vivo X200 — Mana yang Lebih Worth Dibeli?"
-date: 2026-12-09T11:07:00+07:00
+date: 2026-12-09T09:46:00+07:00
 kategori: "value & harga"
 produk_a: "OPPO Find X8"
 produk_b: "vivo X200"

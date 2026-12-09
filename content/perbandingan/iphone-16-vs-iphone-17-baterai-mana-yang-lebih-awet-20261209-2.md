@@ -1,6 +1,6 @@
 ---
 title: "iPhone 16 vs iPhone 17 — Baterai Mana yang Lebih Awet?"
-date: 2026-12-09T08:33:00+07:00
+date: 2026-12-09T08:31:00+07:00
 kategori: "baterai & daya tahan"
 produk_a: "iPhone 16"
 produk_b: "iPhone 17"

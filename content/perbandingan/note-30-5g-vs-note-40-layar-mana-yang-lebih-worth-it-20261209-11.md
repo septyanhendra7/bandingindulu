@@ -1,6 +1,6 @@
 ---
 title: "Note 30 5G vs Note 40 — Layar Mana yang Lebih Worth It?"
-date: 2026-12-09T08:33:00+07:00
+date: 2026-12-09T12:04:00+07:00
 kategori: "layar & display"
 produk_a: "Note 30 5G"
 produk_b: "Note 40"

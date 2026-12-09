@@ -1,6 +1,6 @@
 ---
 title: "Sony WH-1000XM6 vs Bose QC Ultra — Mana yang Lebih Worth Dibeli?"
-date: 2026-12-09T12:33:00+07:00
+date: 2026-12-09T10:38:00+07:00
 kategori: "value & harga"
 produk_a: "Sony WH-1000XM6"
 produk_b: "Bose QC Ultra"

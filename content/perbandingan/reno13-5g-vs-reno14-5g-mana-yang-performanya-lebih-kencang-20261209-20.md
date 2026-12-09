@@ -1,6 +1,6 @@
 ---
 title: "Reno13 5G vs Reno14 5G — Mana yang Performanya Lebih Kencang?"
-date: 2026-12-09T15:18:00+07:00
+date: 2026-12-09T15:24:00+07:00
 kategori: "performa & chipset"
 produk_a: "Reno13 5G"
 produk_b: "Reno14 5G"

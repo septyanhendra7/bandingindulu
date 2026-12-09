@@ -1,6 +1,6 @@
 ---
 title: "Redmi Note 14 5G vs Redmi Note 15 Pro+ — Baterai Mana yang Lebih Awet?"
-date: 2026-12-09T10:55:00+07:00
+date: 2026-12-09T12:48:00+07:00
 kategori: "baterai & daya tahan"
 produk_a: "Redmi Note 14 5G"
 produk_b: "Redmi Note 15 Pro+"

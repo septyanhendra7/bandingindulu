@@ -1,6 +1,6 @@
 ---
 title: "Infinix Hot 60 Pro vs Tecno Spark 40C — Baterai Mana yang Lebih Awet?"
-date: 2026-12-09T10:55:00+07:00
+date: 2026-12-09T09:20:00+07:00
 kategori: "baterai & daya tahan"
 produk_a: "Infinix Hot 60 Pro"
 produk_b: "Tecno Spark 40C"

@@ -1,6 +1,6 @@
 ---
 title: "Acer Aspire 5 vs IdeaPad Slim 3 15 — Layar Mana yang Lebih Worth It?"
-date: 2026-12-09T13:42:00+07:00
+date: 2026-12-09T14:22:00+07:00
 kategori: "layar & display"
 produk_a: "Acer Aspire 5"
 produk_b: "IdeaPad Slim 3 15"

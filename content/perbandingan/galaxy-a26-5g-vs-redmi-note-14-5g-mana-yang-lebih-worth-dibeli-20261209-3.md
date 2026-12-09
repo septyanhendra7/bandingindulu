@@ -1,6 +1,6 @@
 ---
 title: "Galaxy A26 5G vs Redmi Note 14 5G — Mana yang Lebih Worth Dibeli?"
-date: 2026-12-09T09:42:00+07:00
+date: 2026-12-09T09:03:00+07:00
 kategori: "value & harga"
 produk_a: "Galaxy A26 5G"
 produk_b: "Redmi Note 14 5G"

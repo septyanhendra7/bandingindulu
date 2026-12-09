@@ -1,6 +1,6 @@
 ---
 title: "TUF Gaming A15 vs Nitro V 15 — Baterai Mana yang Lebih Awet?"
-date: 2026-12-09T11:18:00+07:00
+date: 2026-12-09T10:03:00+07:00
 kategori: "baterai & daya tahan"
 produk_a: "TUF Gaming A15"
 produk_b: "Nitro V 15"

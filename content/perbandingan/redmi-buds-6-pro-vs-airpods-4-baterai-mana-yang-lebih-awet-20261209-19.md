@@ -1,6 +1,6 @@
 ---
 title: "Redmi Buds 6 Pro vs AirPods 4 — Baterai Mana yang Lebih Awet?"
-date: 2026-12-09T14:07:00+07:00
+date: 2026-12-09T15:05:00+07:00
 kategori: "baterai & daya tahan"
 produk_a: "Redmi Buds 6 Pro"
 produk_b: "AirPods 4"
