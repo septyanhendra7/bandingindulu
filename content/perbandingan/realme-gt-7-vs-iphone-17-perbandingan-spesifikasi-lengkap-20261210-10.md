@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "/perbandingan/realme-gt-7-vs-iphone-17-mana-yang-lebih-worth-dibeli-20261212-13/"
 title: "realme GT 7 vs iPhone 17 — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-10T00:18:00+07:00
 kategori: "spesifikasi lengkap"

@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "/perbandingan/nothing-ear-3-vs-nothing-ear-3a-baterai-mana-yang-lebih-awet-20261216-20/"
 title: "Nothing Ear (3) vs Nothing Ear (3a) — Mana yang Performanya Lebih Kencang?"
 date: 2026-12-16T21:52:00+07:00
 kategori: "performa & chipset"

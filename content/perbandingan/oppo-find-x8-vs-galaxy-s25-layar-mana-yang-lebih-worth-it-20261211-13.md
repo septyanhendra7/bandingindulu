@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "/perbandingan/oppo-find-x8-vs-galaxy-s25-kamera-mana-yang-lebih-bagus-20261212-3/"
 title: "OPPO Find X8 vs Galaxy S25 — Layar Mana yang Lebih Worth It?"
 date: 2026-12-11T00:20:00+07:00
 kategori: "layar & display"

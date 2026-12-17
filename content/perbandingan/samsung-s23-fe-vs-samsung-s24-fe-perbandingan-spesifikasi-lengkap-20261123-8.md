@@ -1,4 +1,10 @@
 ---
+aliases:
+  - "/perbandingan/samsung-s23-fe-vs-samsung-s24-fe/"
+  - "/perbandingan/samsung-s23-fe-vs-samsung-s24-fe-kamera-mana-yang-lebih-bagus-20261126-20/"
+  - "/perbandingan/samsung-s23-fe-vs-samsung-s24-fe-kamera-mana-yang-lebih-bagus-20261204-14/"
+  - "/perbandingan/samsung-s23-fe-vs-samsung-s24-fe-perbandingan-spesifikasi-lengkap-20261126-4/"
+  - "/perbandingan/samsung-s23-fe-vs-samsung-s24-fe-layar-mana-yang-lebih-worth-it-20261124-6/"
 title: "Samsung S23 FE vs Samsung S24 FE — Perbandingan Spesifikasi Lengkap"
 date: 2026-11-23T15:42:00+07:00
 kategori: "spesifikasi lengkap"

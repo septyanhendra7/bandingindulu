@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/ideapad-slim-5-16-vs-matebook-d-16-mana-yang-performanya-lebih-kencang-20261205-9/"
+  - "/perbandingan/ideapad-slim-5-16-vs-matebook-d-16-kamera-mana-yang-lebih-bagus-20261129-6/"
 title: "IdeaPad Slim 5 16 vs MateBook D 16 — Perbandingan Spesifikasi Lengkap"
 date: 2026-11-29T00:38:00+07:00
 kategori: "spesifikasi lengkap"

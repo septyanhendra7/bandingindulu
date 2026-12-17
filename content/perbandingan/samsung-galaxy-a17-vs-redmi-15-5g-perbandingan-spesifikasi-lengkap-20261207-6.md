@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "/perbandingan/samsung-galaxy-a17-vs-redmi-15-5g-kamera-mana-yang-lebih-bagus-20261204-20/"
 title: "Samsung Galaxy A17 vs Redmi 15 5G — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-07T00:13:00+07:00
 kategori: "spesifikasi lengkap"

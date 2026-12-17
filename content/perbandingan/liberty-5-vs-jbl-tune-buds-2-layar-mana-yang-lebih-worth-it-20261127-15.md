@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/liberty-5-vs-jbl-tune-buds-2-mana-yang-lebih-worth-dibeli-20261206-4/"
+  - "/perbandingan/liberty-5-vs-jbl-tune-buds-2-baterai-mana-yang-lebih-awet-20261203-18/"
 title: "Liberty 5 vs JBL Tune Buds 2 — Layar Mana yang Lebih Worth It?"
 date: 2026-11-27T00:45:00+07:00
 kategori: "layar &amp; display"

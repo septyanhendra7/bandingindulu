@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/google-pixel-10-vs-samsung-galaxy-s25-fe-layar-mana-yang-lebih-worth-it-20261213-3/"
+  - "/perbandingan/google-pixel-10-vs-samsung-galaxy-s25-fe-baterai-mana-yang-lebih-awet-20261213-5/"
 title: "Google Pixel 10 vs Samsung Galaxy S25 FE — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-13T00:19:00+07:00
 kategori: "spesifikasi lengkap"

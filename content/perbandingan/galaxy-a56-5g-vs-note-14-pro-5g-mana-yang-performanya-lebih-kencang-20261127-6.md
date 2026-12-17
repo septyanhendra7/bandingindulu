@@ -1,4 +1,9 @@
 ---
+aliases:
+  - "/perbandingan/galaxy-a56-5g-vs-note-14-pro-5g-mana-yang-performanya-lebih-kencang-20261208-2/"
+  - "/perbandingan/galaxy-a56-5g-vs-note-14-pro-5g-mana-yang-lebih-worth-dibeli-20261128-9/"
+  - "/perbandingan/galaxy-a56-5g-vs-note-14-pro-5g-kamera-mana-yang-lebih-bagus-20261201-3/"
+  - "/perbandingan/galaxy-a56-5g-vs-note-14-pro-5g-layar-mana-yang-lebih-worth-it-20261205-16/"
 title: "Galaxy A56 5G vs Note 14 Pro 5G — Mana yang Performanya Lebih Kencang?"
 date: 2026-11-27T00:36:00+07:00
 kategori: "performa &amp; chipset"

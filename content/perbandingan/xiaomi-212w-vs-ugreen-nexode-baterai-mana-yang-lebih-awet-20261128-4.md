@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/xiaomi-212w-vs-ugreen-nexode-kamera-mana-yang-lebih-bagus-20261201-11/"
+  - "/perbandingan/xiaomi-212w-vs-ugreen-nexode-mana-yang-performanya-lebih-kencang-20261208-10/"
 title: "Xiaomi 212W vs UGREEN Nexode — Baterai Mana yang Lebih Awet?"
 date: 2026-11-28T10:07:00+07:00
 kategori: "baterai &amp; daya tahan"

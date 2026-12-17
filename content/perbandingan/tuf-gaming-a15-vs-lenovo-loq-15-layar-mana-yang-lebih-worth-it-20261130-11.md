@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "/perbandingan/tuf-gaming-a15-vs-lenovo-loq-15-layar-mana-yang-lebih-worth-it-20261202-11/"
 title: "TUF Gaming A15 vs Lenovo LOQ 15 — Layar Mana yang Lebih Worth It?"
 date: 2026-11-30T00:00:00+07:00
 kategori: "layar &amp; display"

@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/reno13-5g-vs-reno14-5g-layar-mana-yang-lebih-worth-it-20261212-2/"
+  - "/perbandingan/reno13-5g-vs-reno14-5g-mana-yang-lebih-worth-dibeli-20261211-12/"
 title: "Reno13 5G vs Reno14 5G — Mana yang Performanya Lebih Kencang?"
 date: 2026-12-09T15:24:00+07:00
 kategori: "performa & chipset"

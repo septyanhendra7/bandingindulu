@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/xiaomi-pad-7-vs-galaxy-tab-s10-fe-mana-yang-lebih-worth-dibeli-20261203-5/"
+  - "/perbandingan/xiaomi-pad-7-vs-galaxy-tab-s10-fe-layar-mana-yang-lebih-worth-it-20261127-1/"
 title: "Xiaomi Pad 7 vs Galaxy Tab S10 FE — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-07T00:25:00+07:00
 kategori: "spesifikasi lengkap"

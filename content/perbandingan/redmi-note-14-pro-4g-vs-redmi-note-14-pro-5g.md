@@ -1,4 +1,11 @@
 ---
+aliases:
+  - "/perbandingan/redmi-note-14-pro-4g-vs-redmi-note-14-pro-5g-layar-mana-yang-lebih-worth-it-20261127-5/"
+  - "/perbandingan/redmi-note-14-pro-4g-vs-redmi-note-14-pro-5g-kamera-mana-yang-lebih-bagus-20261201-13/"
+  - "/perbandingan/redmi-note-14-pro-4g-vs-redmi-note-14-pro-5g-mana-yang-performanya-lebih-kencang-20261208-12/"
+  - "/perbandingan/redmi-note-14-pro-4g-vs-redmi-note-14-pro-5g-layar-mana-yang-lebih-worth-it-20261127-17/"
+  - "/perbandingan/redmi-note-14-pro-4g-vs-redmi-note-14-pro-5g-mana-yang-lebih-worth-dibeli-20261128-14/"
+  - "/perbandingan/redmi-note-14-pro-4g-vs-redmi-note-14-pro-5g-mana-yang-lebih-worth-dibeli-20261125-2/"
 title: "Redmi Note 14 Pro 4G vs Redmi Note 14 Pro 5G"
 date: 2026-11-22
 kategori: "BandinginDulu · sebelum beli"

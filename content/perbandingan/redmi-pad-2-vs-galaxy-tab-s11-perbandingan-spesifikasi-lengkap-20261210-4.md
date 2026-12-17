@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/redmi-pad-2-vs-galaxy-tab-s11-perbandingan-spesifikasi-lengkap-20261211-17/"
+  - "/perbandingan/redmi-pad-2-vs-galaxy-tab-s11-mana-yang-lebih-worth-dibeli-20261212-7/"
 title: "Redmi Pad 2 vs Galaxy Tab S11 — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-10T00:06:00+07:00
 kategori: "spesifikasi lengkap"

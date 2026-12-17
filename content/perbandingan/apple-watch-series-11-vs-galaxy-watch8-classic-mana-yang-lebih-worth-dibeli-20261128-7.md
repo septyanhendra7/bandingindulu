@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/apple-watch-series-11-vs-galaxy-watch8-classic-kamera-mana-yang-lebih-bagus-20261204-10/"
+  - "/perbandingan/apple-watch-series-11-vs-galaxy-watch8-classic-baterai-mana-yang-lebih-awet-20261128-20/"
 title: "Apple Watch Series 11 vs Galaxy Watch8 Classic — Mana yang Lebih Worth Dibeli?"
 date: 2026-11-28T11:13:00+07:00
 kategori: "value &amp; harga"

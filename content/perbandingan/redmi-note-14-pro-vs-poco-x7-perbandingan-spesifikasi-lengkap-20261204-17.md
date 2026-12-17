@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/redmi-note-14-pro-vs-poco-x7-kamera-mana-yang-lebih-bagus-20261126-7/"
+  - "/perbandingan/redmi-note-14-pro-vs-poco-x7-kamera-mana-yang-lebih-bagus-20261207-3/"
 title: "Redmi Note 14 Pro vs POCO X7 — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-04T00:32:00+07:00
 kategori: "spesifikasi lengkap"

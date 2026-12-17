@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/soundcore-liberty-5-vs-galaxy-buds3-mana-yang-performanya-lebih-kencang-20261210-3/"
+  - "/perbandingan/soundcore-liberty-5-vs-galaxy-buds3-mana-yang-performanya-lebih-kencang-20261211-16/"
 title: "Soundcore Liberty 5 vs Galaxy Buds3 — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-12T00:15:00+07:00
 kategori: "spesifikasi lengkap"

@@ -1,4 +1,10 @@
 ---
+aliases:
+  - "/perbandingan/apple-ipad-pro-13-2025-vs-samsung-galaxy-tab-s12-ultra-baterai-mana-yang-lebih-awet-20261216-4/"
+  - "/perbandingan/apple-ipad-pro-13-2025-vs-samsung-galaxy-tab-s12-ultra-mana-yang-lebih-worth-dibeli-20261216-10/"
+  - "/perbandingan/apple-ipad-pro-13-2025-vs-samsung-galaxy-tab-s12-ultra-mana-yang-performanya-lebih-kencang-20261217-1/"
+  - "/perbandingan/apple-ipad-pro-13-2025-vs-samsung-galaxy-tab-s12-ultra-layar-mana-yang-lebih-worth-it-20261216-8/"
+  - "/perbandingan/apple-ipad-pro-13-2025-vs-samsung-galaxy-tab-s12-ultra-kamera-mana-yang-lebih-bagus-20261216-6/"
 title: "Apple iPad Pro 13 (2025) vs Samsung Galaxy Tab S12 Ultra — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-16T17:28:00+07:00
 kategori: "spesifikasi lengkap"

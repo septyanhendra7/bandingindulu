@@ -1,4 +1,8 @@
 ---
+aliases:
+  - "/perbandingan/tuf-gaming-a15-vs-nitro-v-15-layar-mana-yang-lebih-worth-it-20261202-7/"
+  - "/perbandingan/tuf-gaming-a15-vs-nitro-v-15-baterai-mana-yang-lebih-awet-20261209-6/"
+  - "/perbandingan/tuf-gaming-a15-vs-nitro-v-15-mana-yang-lebih-worth-dibeli-20261206-20/"
 title: "TUF Gaming A15 vs Nitro V 15 — Layar Mana yang Lebih Worth It?"
 date: 2026-11-30T00:00:00+07:00
 kategori: "layar &amp; display"

@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/sony-xperia-1-vii-vs-sony-xperia-10-vii-layar-mana-yang-lebih-worth-it-20261216-3/"
+  - "/perbandingan/sony-xperia-1-vii-vs-sony-xperia-10-vii-mana-yang-lebih-worth-dibeli-20261216-5/"
 title: "Sony Xperia 1 VII vs Sony Xperia 10 VII — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-16T12:07:00+07:00
 kategori: "spesifikasi lengkap"

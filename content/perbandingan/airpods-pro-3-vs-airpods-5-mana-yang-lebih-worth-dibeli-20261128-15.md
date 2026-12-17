@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/airpods-pro-3-vs-airpods-5-kamera-mana-yang-lebih-bagus-20261201-9/"
+  - "/perbandingan/airpods-pro-3-vs-airpods-5-mana-yang-performanya-lebih-kencang-20261208-8/"
 title: "AirPods Pro 3 vs AirPods 5 — Mana yang Lebih Worth Dibeli?"
 date: 2026-11-28T10:18:00+07:00
 kategori: "value &amp; harga"

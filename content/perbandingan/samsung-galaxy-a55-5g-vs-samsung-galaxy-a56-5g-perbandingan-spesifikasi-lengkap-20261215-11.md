@@ -1,4 +1,10 @@
 ---
+aliases:
+  - "/perbandingan/samsung-galaxy-a55-5g-vs-samsung-galaxy-a56-5g-baterai-mana-yang-lebih-awet-20261215-1/"
+  - "/perbandingan/samsung-galaxy-a55-5g-vs-samsung-galaxy-a56-5g-mana-yang-performanya-lebih-kencang-20261214-18/"
+  - "/perbandingan/samsung-galaxy-a55-5g-vs-samsung-galaxy-a56-5g-layar-mana-yang-lebih-worth-it-20261215-6/"
+  - "/perbandingan/samsung-galaxy-a55-5g-vs-samsung-galaxy-a56-5g-kamera-mana-yang-lebih-bagus-20261215-3/"
+  - "/perbandingan/samsung-galaxy-a55-5g-vs-samsung-galaxy-a56-5g-mana-yang-lebih-worth-dibeli-20261215-8/"
 title: "Samsung Galaxy A55 5G vs Samsung Galaxy A56 5G — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-15T00:26:00+07:00
 kategori: "spesifikasi lengkap"

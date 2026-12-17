@@ -1,4 +1,9 @@
 ---
+aliases:
+  - "/perbandingan/ipad-11-a16-vs-redmi-pad-pro-baterai-mana-yang-lebih-awet-20261128-4/"
+  - "/perbandingan/ipad-11-a16-vs-redmi-pad-pro-mana-yang-performanya-lebih-kencang-20261208-20/"
+  - "/perbandingan/ipad-11-a16-vs-redmi-pad-pro-layar-mana-yang-lebih-worth-it-20261127-13/"
+  - "/perbandingan/ipad-11-a16-vs-redmi-pad-pro-mana-yang-lebih-worth-dibeli-20261128-17/"
 title: "iPad 11 (A16) vs Redmi Pad Pro — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-04T00:22:00+07:00
 kategori: "spesifikasi lengkap"

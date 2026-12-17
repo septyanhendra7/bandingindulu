@@ -1,4 +1,11 @@
 ---
+aliases:
+  - "/perbandingan/zenbook-14-oled-vs-swift-go-14-kamera-mana-yang-lebih-bagus-20261126-14/"
+  - "/perbandingan/zenbook-14-oled-vs-swift-go-14-mana-yang-performanya-lebih-kencang-20261202-17/"
+  - "/perbandingan/zenbook-14-oled-vs-swift-go-14-kamera-mana-yang-lebih-bagus-20261129-13/"
+  - "/perbandingan/zenbook-14-oled-vs-swift-go-14-layar-mana-yang-lebih-worth-it-20261205-4/"
+  - "/perbandingan/zenbook-14-oled-vs-swift-go-14-mana-yang-performanya-lebih-kencang-20261130-17/"
+  - "/perbandingan/zenbook-14-oled-vs-swift-go-14-baterai-mana-yang-lebih-awet-20261128-9/"
 title: "Zenbook 14 OLED vs Swift Go 14 — Perbandingan Spesifikasi Lengkap"
 date: 2026-11-29T00:21:00+07:00
 kategori: "spesifikasi lengkap"

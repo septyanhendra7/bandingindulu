@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/iphone-17-vs-galaxy-s25-layar-mana-yang-lebih-worth-it-20261205-8/"
+  - "/perbandingan/iphone-17-vs-galaxy-s25-kamera-mana-yang-lebih-bagus-20261129-17/"
 title: "iPhone 17 vs Galaxy S25 — Perbandingan Spesifikasi Lengkap"
 date: 2026-11-29T00:25:00+07:00
 kategori: "spesifikasi lengkap"

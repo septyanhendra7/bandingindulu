@@ -1,4 +1,10 @@
 ---
+aliases:
+  - "/perbandingan/xiaomi-15-vs-galaxy-s25-mana-yang-performanya-lebih-kencang-20261205-3/"
+  - "/perbandingan/xiaomi-15-vs-galaxy-s25-perbandingan-spesifikasi-lengkap-20261129-12/"
+  - "/perbandingan/xiaomi-15-vs-galaxy-s25-layar-mana-yang-lebih-worth-it-20261130-16/"
+  - "/perbandingan/xiaomi-15-vs-galaxy-s25-mana-yang-lebih-worth-dibeli-20261128-8/"
+  - "/perbandingan/xiaomi-15-vs-galaxy-s25-layar-mana-yang-lebih-worth-it-20261202-16/"
 title: "Xiaomi 15 vs Galaxy S25 — Perbandingan Spesifikasi Lengkap"
 date: 2026-11-26T11:25:00+07:00
 kategori: "spesifikasi lengkap"

@@ -1,4 +1,8 @@
 ---
+aliases:
+  - "/perbandingan/note-30-5g-vs-note-40-baterai-mana-yang-lebih-awet-20261212-16/"
+  - "/perbandingan/note-30-5g-vs-note-40-kamera-mana-yang-lebih-bagus-20261210-13/"
+  - "/perbandingan/note-30-5g-vs-note-40-baterai-mana-yang-lebih-awet-20261211-3/"
 title: "Note 30 5G vs Note 40 — Layar Mana yang Lebih Worth It?"
 date: 2026-12-09T12:04:00+07:00
 kategori: "layar & display"

@@ -1,4 +1,9 @@
 ---
+aliases:
+  - "/perbandingan/poco-f7-vs-realme-gt-6t-layar-mana-yang-lebih-worth-it-20261205-18/"
+  - "/perbandingan/poco-f7-vs-realme-gt-6t-kamera-mana-yang-lebih-bagus-20261201-5/"
+  - "/perbandingan/poco-f7-vs-realme-gt-6t-mana-yang-performanya-lebih-kencang-20261208-4/"
+  - "/perbandingan/poco-f7-vs-realme-gt-6t-mana-yang-lebih-worth-dibeli-20261128-11/"
 title: "POCO F7 vs realme GT 6T — Mana yang Performanya Lebih Kencang?"
 date: 2026-11-27T00:38:00+07:00
 kategori: "performa &amp; chipset"

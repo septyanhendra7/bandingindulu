@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/poco-m6-pro-5g-vs-redmi-13c-5g-kamera-mana-yang-lebih-bagus-20261207-1/"
+  - "/perbandingan/poco-m6-pro-5g-vs-redmi-13c-5g-kamera-mana-yang-lebih-bagus-20261126-5/"
 title: "POCO M6 Pro 5G vs Redmi 13C 5G — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-04T00:30:00+07:00
 kategori: "spesifikasi lengkap"

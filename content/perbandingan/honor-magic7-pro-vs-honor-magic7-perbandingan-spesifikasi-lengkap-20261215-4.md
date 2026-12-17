@@ -1,4 +1,10 @@
 ---
+aliases:
+  - "/perbandingan/honor-magic7-pro-vs-honor-magic7-baterai-mana-yang-lebih-awet-20261214-14/"
+  - "/perbandingan/honor-magic7-pro-vs-honor-magic7-mana-yang-lebih-worth-dibeli-20261215-2/"
+  - "/perbandingan/honor-magic7-pro-vs-honor-magic7-kamera-mana-yang-lebih-bagus-20261214-16/"
+  - "/perbandingan/honor-magic7-pro-vs-honor-magic7-layar-mana-yang-lebih-worth-it-20261214-19/"
+  - "/perbandingan/honor-magic7-pro-vs-honor-magic7-mana-yang-performanya-lebih-kencang-20261213-19/"
 title: "Honor Magic7 Pro vs Honor Magic7 — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-15T00:08:00+07:00
 kategori: "spesifikasi lengkap"

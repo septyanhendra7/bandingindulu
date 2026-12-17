@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/lenovo-loq-15-vs-hp-victus-15-mana-yang-lebih-worth-dibeli-20261128-1/"
+  - "/perbandingan/lenovo-loq-15-vs-hp-victus-15-mana-yang-lebih-worth-dibeli-20261203-7/"
 title: "Lenovo LOQ 15 vs HP Victus 15 — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-07T00:27:00+07:00
 kategori: "spesifikasi lengkap"

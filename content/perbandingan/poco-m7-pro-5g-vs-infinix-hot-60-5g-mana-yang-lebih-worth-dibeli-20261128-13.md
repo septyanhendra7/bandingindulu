@@ -1,4 +1,8 @@
 ---
+aliases:
+  - "/perbandingan/poco-m7-pro-5g-vs-infinix-hot-60-5g-mana-yang-performanya-lebih-kencang-20261208-6/"
+  - "/perbandingan/poco-m7-pro-5g-vs-infinix-hot-60-5g-layar-mana-yang-lebih-worth-it-20261205-20/"
+  - "/perbandingan/poco-m7-pro-5g-vs-infinix-hot-60-5g-kamera-mana-yang-lebih-bagus-20261201-7/"
 title: "POCO M7 Pro 5G vs Infinix HOT 60 5G — Mana yang Lebih Worth Dibeli?"
 date: 2026-11-28T10:16:00+07:00
 kategori: "value &amp; harga"

@@ -1,4 +1,12 @@
 ---
+aliases:
+  - "/perbandingan/redmi-pad-2-vs-poco-pad-layar-mana-yang-lebih-worth-it-20261130-18/"
+  - "/perbandingan/redmi-pad-2-vs-poco-pad-perbandingan-spesifikasi-lengkap-20261129-14/"
+  - "/perbandingan/redmi-pad-2-vs-poco-pad-mana-yang-performanya-lebih-kencang-20261205-5/"
+  - "/perbandingan/redmi-pad-2-vs-poco-pad-layar-mana-yang-lebih-worth-it-20261127-1/"
+  - "/perbandingan/redmi-pad-2-vs-poco-pad-layar-mana-yang-lebih-worth-it-20261202-18/"
+  - "/perbandingan/redmi-pad-2-vs-poco-pad-kamera-mana-yang-lebih-bagus-20261129-2/"
+  - "/perbandingan/redmi-pad-2-vs-poco-pad-mana-yang-lebih-worth-dibeli-20261128-10/"
 title: "Redmi Pad 2 vs POCO Pad — Perbandingan Spesifikasi Lengkap"
 date: 2026-11-26T11:27:00+07:00
 kategori: "spesifikasi lengkap"

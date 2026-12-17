@@ -1,4 +1,8 @@
 ---
+aliases:
+  - "/perbandingan/rog-ally-vs-steam-deck-oled-mana-yang-performanya-lebih-kencang-20261209-14/"
+  - "/perbandingan/rog-ally-vs-steam-deck-oled-mana-yang-lebih-worth-dibeli-20261211-6/"
+  - "/perbandingan/rog-ally-vs-steam-deck-oled-mana-yang-lebih-worth-dibeli-20261212-19/"
 title: "ROG Ally vs Steam Deck OLED — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-10T00:31:00+07:00
 kategori: "spesifikasi lengkap"

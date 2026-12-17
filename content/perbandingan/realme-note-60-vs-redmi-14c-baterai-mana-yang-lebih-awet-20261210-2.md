@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/realme-note-60-vs-redmi-14c-baterai-mana-yang-lebih-awet-20261211-15/"
+  - "/perbandingan/realme-note-60-vs-redmi-14c-mana-yang-performanya-lebih-kencang-20261212-5/"
 title: "realme Note 60 vs Redmi 14C — Baterai Mana yang Lebih Awet?"
 date: 2026-12-10T00:02:00+07:00
 kategori: "baterai & daya tahan"

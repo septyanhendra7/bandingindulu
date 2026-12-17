@@ -1,4 +1,10 @@
 ---
+aliases:
+  - "/perbandingan/vivo-iqoo-13-vs-vivo-iqoo-neo-10-baterai-mana-yang-lebih-awet-20261214-12/"
+  - "/perbandingan/vivo-iqoo-13-vs-vivo-iqoo-neo-10-mana-yang-performanya-lebih-kencang-20261214-11/"
+  - "/perbandingan/vivo-iqoo-13-vs-vivo-iqoo-neo-10-mana-yang-lebih-worth-dibeli-20261214-17/"
+  - "/perbandingan/vivo-iqoo-13-vs-vivo-iqoo-neo-10-layar-mana-yang-lebih-worth-it-20261214-15/"
+  - "/perbandingan/vivo-iqoo-13-vs-vivo-iqoo-neo-10-kamera-mana-yang-lebih-bagus-20261214-13/"
 title: "vivo iQOO 13 vs vivo iQOO Neo 10 — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-14T00:25:00+07:00
 kategori: "spesifikasi lengkap"

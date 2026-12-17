@@ -1,4 +1,12 @@
 ---
+aliases:
+  - "/perbandingan/realme-c75-vs-poco-x7-mana-yang-lebih-worth-dibeli-20261125-8/"
+  - "/perbandingan/realme-c75-vs-poco-x7-mana-yang-performanya-lebih-kencang-20261124-9/"
+  - "/perbandingan/realme-c75-vs-poco-x7-mana-yang-lebih-worth-dibeli-20261128-7/"
+  - "/perbandingan/realme-c75-vs-poco-x7-mana-yang-performanya-lebih-kencang-20261127-4/"
+  - "/perbandingan/realme-c75-vs-poco-x7-kamera-mana-yang-lebih-bagus-20261123-11/"
+  - "/perbandingan/realme-c75-vs-poco-x7-layar-mana-yang-lebih-worth-it-20261205-14/"
+  - "/perbandingan/realme-c75-vs-poco-x7-kamera-mana-yang-lebih-bagus-20261201-1/"
 title: "realme C75 vs POCO X7"
 date: 2026-11-22
 kategori: "BandinginDulu · sebelum beli"

@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/xiaomi-pad-7-pro-vs-oneplus-pad-2-baterai-mana-yang-lebih-awet-20261128-6/"
+  - "/perbandingan/xiaomi-pad-7-pro-vs-oneplus-pad-2-mana-yang-lebih-worth-dibeli-20261128-19/"
 title: "Xiaomi Pad 7 Pro vs OnePlus Pad 2 — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-04T00:24:00+07:00
 kategori: "spesifikasi lengkap"

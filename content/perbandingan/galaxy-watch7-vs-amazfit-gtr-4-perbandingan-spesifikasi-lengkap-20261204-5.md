@@ -1,4 +1,11 @@
 ---
+aliases:
+  - "/perbandingan/galaxy-watch7-vs-amazfit-gtr-4-mana-yang-lebih-worth-dibeli-20261128-20/"
+  - "/perbandingan/galaxy-watch7-vs-amazfit-gtr-4-baterai-mana-yang-lebih-awet-20261128-2/"
+  - "/perbandingan/galaxy-watch7-vs-amazfit-gtr-4-mana-yang-performanya-lebih-kencang-20261208-18/"
+  - "/perbandingan/galaxy-watch7-vs-amazfit-gtr-4-layar-mana-yang-lebih-worth-it-20261127-11/"
+  - "/perbandingan/galaxy-watch7-vs-amazfit-gtr-4-kamera-mana-yang-lebih-bagus-20261201-19/"
+  - "/perbandingan/galaxy-watch7-vs-amazfit-gtr-4-kamera-mana-yang-lebih-bagus-20261126-3/"
 title: "Galaxy Watch7 vs Amazfit GTR 4 — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-04T00:20:00+07:00
 kategori: "spesifikasi lengkap"

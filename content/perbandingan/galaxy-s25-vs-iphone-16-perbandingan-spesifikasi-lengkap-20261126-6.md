@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/galaxy-s25-vs-iphone-16-kamera-mana-yang-lebih-bagus-20261204-16/"
+  - "/perbandingan/galaxy-s25-vs-iphone-16-perbandingan-spesifikasi-lengkap-20261207-2/"
 title: "Galaxy S25 vs iPhone 16 — Perbandingan Spesifikasi Lengkap"
 date: 2026-11-26T11:18:00+07:00
 kategori: "spesifikasi lengkap"

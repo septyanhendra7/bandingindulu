@@ -1,4 +1,11 @@
 ---
+aliases:
+  - "/perbandingan/apple-iphone-15-vs-samsung-galaxy-s24-baterai-mana-yang-lebih-awet-20261125-14/"
+  - "/perbandingan/apple-iphone-15-vs-samsung-galaxy-s24-layar-mana-yang-lebih-worth-it-20261124-10/"
+  - "/perbandingan/apple-iphone-15-vs-samsung-galaxy-s24-perbandingan-spesifikasi-lengkap-20261126-5/"
+  - "/perbandingan/apple-iphone-15-vs-samsung-galaxy-s24-perbandingan-spesifikasi-lengkap-20261126-4/"
+  - "/perbandingan/apple-iphone-15-vs-samsung-galaxy-s24/"
+  - "/perbandingan/apple-iphone-15-vs-samsung-galaxy-s24-mana-yang-lebih-worth-dibeli-20261206-12/"
 title: "Apple iPhone 15 vs Samsung Galaxy S24 — Perbandingan Spesifikasi Lengkap"
 date: 2026-11-23T19:33:00+07:00
 kategori: "spesifikasi lengkap"

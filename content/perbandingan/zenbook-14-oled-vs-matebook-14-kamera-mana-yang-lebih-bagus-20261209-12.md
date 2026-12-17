@@ -1,4 +1,8 @@
 ---
+aliases:
+  - "/perbandingan/zenbook-14-oled-vs-matebook-14-baterai-mana-yang-lebih-awet-20261210-14/"
+  - "/perbandingan/zenbook-14-oled-vs-matebook-14-mana-yang-performanya-lebih-kencang-20261212-17/"
+  - "/perbandingan/zenbook-14-oled-vs-matebook-14-mana-yang-performanya-lebih-kencang-20261211-4/"
 title: "Zenbook 14 OLED vs MateBook 14 — Kamera Mana yang Lebih Bagus?"
 date: 2026-12-09T12:32:00+07:00
 kategori: "kamera"

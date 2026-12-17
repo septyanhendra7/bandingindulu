@@ -1,4 +1,14 @@
 ---
+aliases:
+  - "/perbandingan/redmi-note-13-pro-vs-infinix-note-40-kamera-mana-yang-lebih-bagus-20261129-8/"
+  - "/perbandingan/redmi-note-13-pro-vs-infinix-note-40-mana-yang-performanya-lebih-kencang-20261130-12/"
+  - "/perbandingan/redmi-note-13-pro-vs-infinix-note-40-perbandingan-spesifikasi-lengkap-20261129-20/"
+  - "/perbandingan/redmi-note-13-pro-vs-infinix-note-40/"
+  - "/perbandingan/redmi-note-13-pro-vs-infinix-note-40-kamera-mana-yang-lebih-bagus-20261126-1/"
+  - "/perbandingan/redmi-note-13-pro-vs-infinix-note-40-mana-yang-lebih-worth-dibeli-20261125-10/"
+  - "/perbandingan/redmi-note-13-pro-vs-infinix-note-40-mana-yang-performanya-lebih-kencang-20261202-12/"
+  - "/perbandingan/redmi-note-13-pro-vs-infinix-note-40-kamera-mana-yang-lebih-bagus-20261126-9/"
+  - "/perbandingan/redmi-note-13-pro-vs-infinix-note-40-baterai-mana-yang-lebih-awet-20261128-4/"
 title: "Redmi Note 13 Pro vs Infinix Note 40 — Perbandingan Spesifikasi Lengkap"
 date: 2026-11-23T08:18:00+07:00
 kategori: "spesifikasi lengkap"

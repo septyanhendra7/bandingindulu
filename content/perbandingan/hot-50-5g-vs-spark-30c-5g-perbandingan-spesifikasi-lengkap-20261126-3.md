@@ -1,4 +1,12 @@
 ---
+aliases:
+  - "/perbandingan/hot-50-5g-vs-spark-30c-5g-mana-yang-lebih-worth-dibeli-20261128-6/"
+  - "/perbandingan/hot-50-5g-vs-spark-30c-5g-perbandingan-spesifikasi-lengkap-20261126-11/"
+  - "/perbandingan/hot-50-5g-vs-spark-30c-5g-baterai-mana-yang-lebih-awet-20261125-12/"
+  - "/perbandingan/hot-50-5g-vs-spark-30c-5g-perbandingan-spesifikasi-lengkap-20261129-10/"
+  - "/perbandingan/hot-50-5g-vs-spark-30c-5g-mana-yang-performanya-lebih-kencang-20261205-1/"
+  - "/perbandingan/hot-50-5g-vs-spark-30c-5g-layar-mana-yang-lebih-worth-it-20261202-14/"
+  - "/perbandingan/hot-50-5g-vs-spark-30c-5g-layar-mana-yang-lebih-worth-it-20261130-14/"
 title: "Hot 50 5G vs Spark 30C 5G — Perbandingan Spesifikasi Lengkap"
 date: 2026-11-26T00:03:00+07:00
 kategori: "spesifikasi lengkap"

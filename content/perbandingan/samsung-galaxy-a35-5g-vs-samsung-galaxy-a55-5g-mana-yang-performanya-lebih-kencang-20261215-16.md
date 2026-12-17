@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "/perbandingan/samsung-galaxy-a35-5g-vs-samsung-galaxy-a55-5g-baterai-mana-yang-lebih-awet-20261215-19/"
 title: "Samsung Galaxy A35 5G vs Samsung Galaxy A55 5G — Mana yang Performanya Lebih Kencang?"
 date: 2026-12-15T00:39:00+07:00
 kategori: "performa & chipset"

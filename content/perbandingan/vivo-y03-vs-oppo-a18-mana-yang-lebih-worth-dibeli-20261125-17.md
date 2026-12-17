@@ -1,4 +1,11 @@
 ---
+aliases:
+  - "/perbandingan/vivo-y03-vs-oppo-a18-kamera-mana-yang-lebih-bagus-20261126-8/"
+  - "/perbandingan/vivo-y03-vs-oppo-a18-mana-yang-lebih-worth-dibeli-20261209-1/"
+  - "/perbandingan/vivo-y03-vs-oppo-a18-baterai-mana-yang-lebih-awet-20261206-15/"
+  - "/perbandingan/vivo-y03-vs-oppo-a18-mana-yang-performanya-lebih-kencang-20261202-2/"
+  - "/perbandingan/vivo-y03-vs-oppo-a18-kamera-mana-yang-lebih-bagus-20261126-1/"
+  - "/perbandingan/vivo-y03-vs-oppo-a18-mana-yang-performanya-lebih-kencang-20261130-2/"
 title: "vivo Y03 vs OPPO A18 — Mana yang Lebih Worth Dibeli?"
 date: 2026-11-25T13:29:00+07:00
 kategori: "value &amp; harga"

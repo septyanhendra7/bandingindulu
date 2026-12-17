@@ -1,4 +1,10 @@
 ---
+aliases:
+  - "/perbandingan/galaxy-a35-5g-vs-galaxy-a55-5g-perbandingan-spesifikasi-lengkap-20261126-2/"
+  - "/perbandingan/galaxy-a35-5g-vs-galaxy-a55-5g-kamera-mana-yang-lebih-bagus-20261204-12/"
+  - "/perbandingan/galaxy-a35-5g-vs-galaxy-a55-5g-layar-mana-yang-lebih-worth-it-20261124-4/"
+  - "/perbandingan/galaxy-a35-5g-vs-galaxy-a55-5g/"
+  - "/perbandingan/galaxy-a35-5g-vs-galaxy-a55-5g-kamera-mana-yang-lebih-bagus-20261126-18/"
 title: "Galaxy A35 5G vs Galaxy A55 5G — Perbandingan Spesifikasi Lengkap"
 date: 2026-11-23T13:18:00+07:00
 kategori: "spesifikasi lengkap"

@@ -1,4 +1,11 @@
 ---
+aliases:
+  - "/perbandingan/galaxy-a16-5g-vs-redmi-14c-5g-mana-yang-performanya-lebih-kencang-20261208-14/"
+  - "/perbandingan/galaxy-a16-5g-vs-redmi-14c-5g-mana-yang-lebih-worth-dibeli-20261125-4/"
+  - "/perbandingan/galaxy-a16-5g-vs-redmi-14c-5g-kamera-mana-yang-lebih-bagus-20261201-15/"
+  - "/perbandingan/galaxy-a16-5g-vs-redmi-14c-5g-layar-mana-yang-lebih-worth-it-20261127-7/"
+  - "/perbandingan/galaxy-a16-5g-vs-redmi-14c-5g-layar-mana-yang-lebih-worth-it-20261127-19/"
+  - "/perbandingan/galaxy-a16-5g-vs-redmi-14c-5g-mana-yang-lebih-worth-dibeli-20261128-16/"
 title: "Galaxy A16 5G vs Redmi 14C 5G — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-04T00:16:00+07:00
 kategori: "spesifikasi lengkap"

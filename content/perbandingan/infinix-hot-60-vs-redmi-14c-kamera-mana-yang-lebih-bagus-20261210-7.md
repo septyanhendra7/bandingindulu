@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/infinix-hot-60-vs-redmi-14c-baterai-mana-yang-lebih-awet-20261212-10/"
+  - "/perbandingan/infinix-hot-60-vs-redmi-14c-kamera-mana-yang-lebih-bagus-20261211-20/"
 title: "Infinix Hot 60 vs Redmi 14C — Kamera Mana yang Lebih Bagus?"
 date: 2026-12-10T00:12:00+07:00
 kategori: "kamera"

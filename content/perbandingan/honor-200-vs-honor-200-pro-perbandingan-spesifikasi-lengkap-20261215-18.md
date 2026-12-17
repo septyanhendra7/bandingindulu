@@ -1,4 +1,10 @@
 ---
+aliases:
+  - "/perbandingan/honor-200-vs-honor-200-pro-kamera-mana-yang-lebih-bagus-20261215-10/"
+  - "/perbandingan/honor-200-vs-honor-200-pro-mana-yang-lebih-worth-dibeli-20261215-15/"
+  - "/perbandingan/honor-200-vs-honor-200-pro-mana-yang-performanya-lebih-kencang-20261215-5/"
+  - "/perbandingan/honor-200-vs-honor-200-pro-baterai-mana-yang-lebih-awet-20261215-7/"
+  - "/perbandingan/honor-200-vs-honor-200-pro-layar-mana-yang-lebih-worth-it-20261215-13/"
 title: "Honor 200 vs Honor 200 Pro — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-15T00:44:00+07:00
 kategori: "spesifikasi lengkap"

@@ -1,4 +1,9 @@
 ---
+aliases:
+  - "/perbandingan/redmi-note-14-vs-realme-note-60-baterai-mana-yang-lebih-awet-20261203-2/"
+  - "/perbandingan/redmi-note-14-vs-realme-note-60-kamera-mana-yang-lebih-bagus-20261207-15/"
+  - "/perbandingan/redmi-note-14-vs-realme-note-60-perbandingan-spesifikasi-lengkap-20261126-19/"
+  - "/perbandingan/redmi-note-14-vs-realme-note-60-mana-yang-performanya-lebih-kencang-20261127-18/"
 title: "Redmi Note 14 vs realme Note 60 — Perbandingan Spesifikasi Lengkap"
 date: 2026-11-26T00:17:00+07:00
 kategori: "spesifikasi lengkap"

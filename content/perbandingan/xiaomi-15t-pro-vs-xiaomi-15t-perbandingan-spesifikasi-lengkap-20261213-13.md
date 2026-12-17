@@ -1,4 +1,10 @@
 ---
+aliases:
+  - "/perbandingan/xiaomi-15t-pro-vs-xiaomi-15t-mana-yang-performanya-lebih-kencang-20261213-8/"
+  - "/perbandingan/xiaomi-15t-pro-vs-xiaomi-15t-mana-yang-lebih-worth-dibeli-20261213-12/"
+  - "/perbandingan/xiaomi-15t-pro-vs-xiaomi-15t-baterai-mana-yang-lebih-awet-20261213-9/"
+  - "/perbandingan/xiaomi-15t-pro-vs-xiaomi-15t-kamera-mana-yang-lebih-bagus-20261213-10/"
+  - "/perbandingan/xiaomi-15t-pro-vs-xiaomi-15t-layar-mana-yang-lebih-worth-it-20261213-11/"
 title: "Xiaomi 15T Pro vs Xiaomi 15T — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-13T00:16:00+07:00
 kategori: "spesifikasi lengkap"

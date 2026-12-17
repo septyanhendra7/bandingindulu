@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "/perbandingan/galaxy-s25-fe-vs-iphone-16e-kamera-mana-yang-lebih-bagus-20261207-5/"
 title: "Galaxy S25 FE vs iPhone 16e — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-04T00:34:00+07:00
 kategori: "spesifikasi lengkap"

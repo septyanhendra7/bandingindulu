@@ -1,4 +1,10 @@
 ---
+aliases:
+  - "/perbandingan/galaxy-a05s-vs-redmi-a3x-layar-mana-yang-lebih-worth-it-20261208-1/"
+  - "/perbandingan/galaxy-a05s-vs-redmi-a3x-mana-yang-performanya-lebih-kencang-20261205-15/"
+  - "/perbandingan/galaxy-a05s-vs-redmi-a3x-baterai-mana-yang-lebih-awet-20261125-9/"
+  - "/perbandingan/galaxy-a05s-vs-redmi-a3x-layar-mana-yang-lebih-worth-it-20261127-5/"
+  - "/perbandingan/galaxy-a05s-vs-redmi-a3x-baterai-mana-yang-lebih-awet-20261128-8/"
 title: "Galaxy A05s vs Redmi A3x — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-01T00:21:00+07:00
 kategori: "spesifikasi lengkap"

@@ -1,4 +1,9 @@
 ---
+aliases:
+  - "/perbandingan/galaxy-s26-ultra-vs-galaxy-s26-baterai-mana-yang-lebih-awet-20261215-12/"
+  - "/perbandingan/galaxy-s26-ultra-vs-galaxy-s26-layar-mana-yang-lebih-worth-it-20261215-17/"
+  - "/perbandingan/galaxy-s26-ultra-vs-galaxy-s26-kamera-mana-yang-lebih-bagus-20261215-14/"
+  - "/perbandingan/galaxy-s26-ultra-vs-galaxy-s26-mana-yang-lebih-worth-dibeli-20261215-20/"
 title: "Galaxy S26 Ultra vs Galaxy S26+ — Mana yang Performanya Lebih Kencang?"
 date: 2026-12-15T00:21:00+07:00
 kategori: "performa & chipset"

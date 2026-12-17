@@ -1,4 +1,8 @@
 ---
+aliases:
+  - "/perbandingan/poco-c75-vs-realme-c61-layar-mana-yang-lebih-worth-it-20261127-13/"
+  - "/perbandingan/poco-c75-vs-realme-c61-mana-yang-lebih-worth-dibeli-20261206-2/"
+  - "/perbandingan/poco-c75-vs-realme-c61-baterai-mana-yang-lebih-awet-20261203-16/"
 title: "POCO C75 vs realme C61 — Perbandingan Spesifikasi Lengkap"
 date: 2026-11-26T00:13:00+07:00
 kategori: "spesifikasi lengkap"

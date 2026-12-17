@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/galaxy-a17-vs-galaxy-a06-layar-mana-yang-lebih-worth-it-20261212-8/"
+  - "/perbandingan/galaxy-a17-vs-galaxy-a06-mana-yang-lebih-worth-dibeli-20261211-18/"
 title: "Galaxy A17 vs Galaxy A06 — Mana yang Lebih Worth Dibeli?"
 date: 2026-12-10T00:08:00+07:00
 kategori: "value & harga"

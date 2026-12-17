@@ -1,4 +1,10 @@
 ---
+aliases:
+  - "/perbandingan/samsung-galaxy-tab-s10-fe-vs-xiaomi-pad-7-pro-kamera-mana-yang-lebih-bagus-20261214-7/"
+  - "/perbandingan/samsung-galaxy-tab-s10-fe-vs-xiaomi-pad-7-pro-mana-yang-lebih-worth-dibeli-20261214-9/"
+  - "/perbandingan/samsung-galaxy-tab-s10-fe-vs-xiaomi-pad-7-pro-layar-mana-yang-lebih-worth-it-20261214-8/"
+  - "/perbandingan/samsung-galaxy-tab-s10-fe-vs-xiaomi-pad-7-pro-baterai-mana-yang-lebih-awet-20261214-6/"
+  - "/perbandingan/samsung-galaxy-tab-s10-fe-vs-xiaomi-pad-7-pro-mana-yang-performanya-lebih-kencang-20261214-5/"
 title: "Samsung Galaxy Tab S10 FE vs Xiaomi Pad 7 Pro — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-14T00:12:00+07:00
 kategori: "spesifikasi lengkap"

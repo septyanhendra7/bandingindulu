@@ -1,4 +1,9 @@
 ---
+aliases:
+  - "/perbandingan/iphone-16-vs-iphone-17-layar-mana-yang-lebih-worth-it-20261202-3/"
+  - "/perbandingan/iphone-16-vs-iphone-17-baterai-mana-yang-lebih-awet-20261209-2/"
+  - "/perbandingan/iphone-16-vs-iphone-17-layar-mana-yang-lebih-worth-it-20261130-3/"
+  - "/perbandingan/iphone-16-vs-iphone-17-mana-yang-lebih-worth-dibeli-20261206-16/"
 title: "iPhone 16 vs iPhone 17 — Perbandingan Spesifikasi Lengkap"
 date: 2026-11-26T08:07:00+07:00
 kategori: "spesifikasi lengkap"

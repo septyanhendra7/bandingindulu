@@ -1,4 +1,12 @@
 ---
+aliases:
+  - "/perbandingan/realme-c75-vs-redmi-note-14-layar-mana-yang-lebih-worth-it-20261208-11/"
+  - "/perbandingan/realme-c75-vs-redmi-note-14-mana-yang-performanya-lebih-kencang-20261124-15/"
+  - "/perbandingan/realme-c75-vs-redmi-note-14-mana-yang-performanya-lebih-kencang-20261127-4/"
+  - "/perbandingan/realme-c75-vs-redmi-note-14/"
+  - "/perbandingan/realme-c75-vs-redmi-note-14-mana-yang-performanya-lebih-kencang-20261127-16/"
+  - "/perbandingan/realme-c75-vs-redmi-note-14-baterai-mana-yang-lebih-awet-20261125-1/"
+  - "/perbandingan/realme-c75-vs-redmi-note-14-baterai-mana-yang-lebih-awet-20261128-13/"
 title: "Realme C75 vs Redmi Note 14 — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-01T00:31:00+07:00
 kategori: "spesifikasi lengkap"

@@ -1,4 +1,11 @@
 ---
+aliases:
+  - "/perbandingan/realme-12-pro-5g-vs-infinix-note-40-pro-5g-layar-mana-yang-lebih-worth-it-20261127-15/"
+  - "/perbandingan/realme-12-pro-5g-vs-infinix-note-40-pro-5g/"
+  - "/perbandingan/realme-12-pro-5g-vs-infinix-note-40-pro-5g-kamera-mana-yang-lebih-bagus-20261123-15/"
+  - "/perbandingan/realme-12-pro-5g-vs-infinix-note-40-pro-5g-mana-yang-performanya-lebih-kencang-20261124-13/"
+  - "/perbandingan/realme-12-pro-5g-vs-infinix-note-40-pro-5g-kamera-mana-yang-lebih-bagus-20261126-16/"
+  - "/perbandingan/realme-12-pro-5g-vs-infinix-note-40-pro-5g-kamera-mana-yang-lebih-bagus-20261126-14/"
 title: "realme 12 Pro+ 5G vs Infinix Note 40 Pro+ 5G — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-07T00:19:00+07:00
 kategori: "spesifikasi lengkap"

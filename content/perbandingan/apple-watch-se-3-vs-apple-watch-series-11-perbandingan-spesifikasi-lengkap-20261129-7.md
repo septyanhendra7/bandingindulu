@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/apple-watch-se-3-vs-apple-watch-series-11-layar-mana-yang-lebih-worth-it-20261205-10/"
+  - "/perbandingan/apple-watch-se-3-vs-apple-watch-series-11-kamera-mana-yang-lebih-bagus-20261129-19/"
 title: "Apple Watch SE 3 vs Apple Watch Series 11 — Perbandingan Spesifikasi Lengkap"
 date: 2026-11-29T00:27:00+07:00
 kategori: "spesifikasi lengkap"

@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/redmi-buds-6-pro-vs-airpods-4-baterai-mana-yang-lebih-awet-20261209-19/"
+  - "/perbandingan/redmi-buds-6-pro-vs-airpods-4-mana-yang-lebih-worth-dibeli-20261212-1/"
 title: "Redmi Buds 6 Pro vs AirPods 4 — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-11T00:17:00+07:00
 kategori: "spesifikasi lengkap"

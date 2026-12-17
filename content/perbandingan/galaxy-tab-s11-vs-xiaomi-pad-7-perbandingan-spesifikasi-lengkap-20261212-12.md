@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "/perbandingan/galaxy-tab-s11-vs-xiaomi-pad-7-mana-yang-performanya-lebih-kencang-20261210-9/"
 title: "Galaxy Tab S11 vs Xiaomi Pad 7 — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-12T00:33:00+07:00
 kategori: "spesifikasi lengkap"

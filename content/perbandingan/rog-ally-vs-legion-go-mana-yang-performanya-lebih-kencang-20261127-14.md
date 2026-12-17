@@ -1,4 +1,8 @@
 ---
+aliases:
+  - "/perbandingan/rog-ally-vs-legion-go-kamera-mana-yang-lebih-bagus-20261204-8/"
+  - "/perbandingan/rog-ally-vs-legion-go-baterai-mana-yang-lebih-awet-20261128-18/"
+  - "/perbandingan/rog-ally-vs-legion-go-mana-yang-lebih-worth-dibeli-20261128-5/"
 title: "ROG Ally vs Legion Go — Mana yang Performanya Lebih Kencang?"
 date: 2026-11-27T11:54:00+07:00
 kategori: "performa &amp; chipset"

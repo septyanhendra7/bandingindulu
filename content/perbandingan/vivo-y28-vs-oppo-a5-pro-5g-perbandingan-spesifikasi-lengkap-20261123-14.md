@@ -1,4 +1,13 @@
 ---
+aliases:
+  - "/perbandingan/vivo-y28-vs-oppo-a5-pro-5g-layar-mana-yang-lebih-worth-it-20261202-1/"
+  - "/perbandingan/vivo-y28-vs-oppo-a5-pro-5g-perbandingan-spesifikasi-lengkap-20261126-7/"
+  - "/perbandingan/vivo-y28-vs-oppo-a5-pro-5g-perbandingan-spesifikasi-lengkap-20261126-6/"
+  - "/perbandingan/vivo-y28-vs-oppo-a5-pro-5g-mana-yang-lebih-worth-dibeli-20261206-14/"
+  - "/perbandingan/vivo-y28-vs-oppo-a5-pro-5g-baterai-mana-yang-lebih-awet-20261125-16/"
+  - "/perbandingan/vivo-y28-vs-oppo-a5-pro-5g-layar-mana-yang-lebih-worth-it-20261124-12/"
+  - "/perbandingan/vivo-y28-vs-oppo-a5-pro-5g/"
+  - "/perbandingan/vivo-y28-vs-oppo-a5-pro-5g-layar-mana-yang-lebih-worth-it-20261130-1/"
 title: "vivo Y28 vs OPPO A5 Pro 5G — Perbandingan Spesifikasi Lengkap"
 date: 2026-11-23T21:55:00+07:00
 kategori: "spesifikasi lengkap"

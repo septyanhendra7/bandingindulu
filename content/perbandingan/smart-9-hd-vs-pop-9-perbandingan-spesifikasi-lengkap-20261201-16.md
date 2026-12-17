@@ -1,4 +1,11 @@
 ---
+aliases:
+  - "/perbandingan/smart-9-hd-vs-pop-9-baterai-mana-yang-lebih-awet-20261128-17/"
+  - "/perbandingan/smart-9-hd-vs-pop-9-baterai-mana-yang-lebih-awet-20261125-5/"
+  - "/perbandingan/smart-9-hd-vs-pop-9-layar-mana-yang-lebih-worth-it-20261208-15/"
+  - "/perbandingan/smart-9-hd-vs-pop-9-mana-yang-performanya-lebih-kencang-20261127-8/"
+  - "/perbandingan/smart-9-hd-vs-pop-9-mana-yang-performanya-lebih-kencang-20261127-20/"
+  - "/perbandingan/smart-9-hd-vs-pop-9-kamera-mana-yang-lebih-bagus-20261204-2/"
 title: "Smart 9 HD vs Pop 9 — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-01T00:35:00+07:00
 kategori: "spesifikasi lengkap"

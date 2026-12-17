@@ -1,4 +1,8 @@
 ---
+aliases:
+  - "/perbandingan/redmi-note-14-5g-vs-redmi-note-15-pro-mana-yang-performanya-lebih-kencang-20261210-15/"
+  - "/perbandingan/redmi-note-14-5g-vs-redmi-note-15-pro-baterai-mana-yang-lebih-awet-20261209-13/"
+  - "/perbandingan/redmi-note-14-5g-vs-redmi-note-15-pro-perbandingan-spesifikasi-lengkap-20261212-18/"
 title: "Redmi Note 14 5G vs Redmi Note 15 Pro+ — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-11T00:07:00+07:00
 kategori: "spesifikasi lengkap"

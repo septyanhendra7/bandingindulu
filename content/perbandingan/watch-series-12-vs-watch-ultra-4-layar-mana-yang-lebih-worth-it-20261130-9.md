@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/watch-series-12-vs-watch-ultra-4-baterai-mana-yang-lebih-awet-20261209-8/"
+  - "/perbandingan/watch-series-12-vs-watch-ultra-4-layar-mana-yang-lebih-worth-it-20261202-9/"
 title: "Watch Series 12 vs Watch Ultra 4 — Layar Mana yang Lebih Worth It?"
 date: 2026-11-30T00:00:00+07:00
 kategori: "layar &amp; display"

@@ -1,4 +1,13 @@
 ---
+aliases:
+  - "/perbandingan/oppo-reno12-5g-vs-reno12-pro-5g-mana-yang-performanya-lebih-kencang-20261202-13/"
+  - "/perbandingan/oppo-reno12-5g-vs-reno12-pro-5g-kamera-mana-yang-lebih-bagus-20261126-10/"
+  - "/perbandingan/oppo-reno12-5g-vs-reno12-pro-5g-kamera-mana-yang-lebih-bagus-20261129-9/"
+  - "/perbandingan/oppo-reno12-5g-vs-reno12-pro-5g-baterai-mana-yang-lebih-awet-20261128-5/"
+  - "/perbandingan/oppo-reno12-5g-vs-reno12-pro-5g-kamera-mana-yang-lebih-bagus-20261126-2/"
+  - "/perbandingan/oppo-reno12-5g-vs-reno12-pro-5g-mana-yang-lebih-worth-dibeli-20261125-11/"
+  - "/perbandingan/oppo-reno12-5g-vs-reno12-pro-5g/"
+  - "/perbandingan/oppo-reno12-5g-vs-reno12-pro-5g-mana-yang-performanya-lebih-kencang-20261130-13/"
 title: "OPPO Reno12 5G vs Reno12 Pro 5G — Perbandingan Spesifikasi Lengkap"
 date: 2026-11-23T09:33:00+07:00
 kategori: "spesifikasi lengkap"

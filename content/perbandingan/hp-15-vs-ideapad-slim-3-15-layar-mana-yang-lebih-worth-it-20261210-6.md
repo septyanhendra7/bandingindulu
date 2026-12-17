@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/hp-15-vs-ideapad-slim-3-15-kamera-mana-yang-lebih-bagus-20261212-9/"
+  - "/perbandingan/hp-15-vs-ideapad-slim-3-15-layar-mana-yang-lebih-worth-it-20261211-19/"
 title: "HP 15 vs IdeaPad Slim 3 15 — Layar Mana yang Lebih Worth It?"
 date: 2026-12-10T00:10:00+07:00
 kategori: "layar & display"

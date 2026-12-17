@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "/perbandingan/google-pixel-10-vs-google-pixel-10-pro-mana-yang-lebih-worth-dibeli-20261217-2/"
 title: "Google Pixel 10 vs Google Pixel 10 Pro — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-13T00:00:00+07:00
 kategori: "spesifikasi lengkap"

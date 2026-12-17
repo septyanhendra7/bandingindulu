@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/ideapad-slim-5-16-vs-acer-aspire-5-layar-mana-yang-lebih-worth-it-20261212-14/"
+  - "/perbandingan/ideapad-slim-5-16-vs-acer-aspire-5-layar-mana-yang-lebih-worth-it-20261211-1/"
 title: "IdeaPad Slim 5 16 vs Acer Aspire 5 — Mana yang Lebih Worth Dibeli?"
 date: 2026-12-10T00:21:00+07:00
 kategori: "value & harga"

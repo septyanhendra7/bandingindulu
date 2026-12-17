@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/jbl-charge-6-vs-soundcore-boom-2-baterai-mana-yang-lebih-awet-20261128-14/"
+  - "/perbandingan/jbl-charge-6-vs-soundcore-boom-2-layar-mana-yang-lebih-worth-it-20261208-7/"
 title: "JBL Charge 6 vs soundcore Boom 2 — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-01T00:27:00+07:00
 kategori: "spesifikasi lengkap"

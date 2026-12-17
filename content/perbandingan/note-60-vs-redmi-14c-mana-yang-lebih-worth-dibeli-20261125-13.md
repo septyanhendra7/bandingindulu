@@ -1,4 +1,12 @@
 ---
+aliases:
+  - "/perbandingan/note-60-vs-redmi-14c-kamera-mana-yang-lebih-bagus-20261126-12/"
+  - "/perbandingan/note-60-vs-redmi-14c-kamera-mana-yang-lebih-bagus-20261129-11/"
+  - "/perbandingan/note-60-vs-redmi-14c-kamera-mana-yang-lebih-bagus-20261126-4/"
+  - "/perbandingan/note-60-vs-redmi-14c-mana-yang-performanya-lebih-kencang-20261130-15/"
+  - "/perbandingan/note-60-vs-redmi-14c-mana-yang-performanya-lebih-kencang-20261202-15/"
+  - "/perbandingan/note-60-vs-redmi-14c-layar-mana-yang-lebih-worth-it-20261205-2/"
+  - "/perbandingan/note-60-vs-redmi-14c-baterai-mana-yang-lebih-awet-20261128-7/"
 title: "Note 60 vs Redmi 14C — Mana yang Lebih Worth Dibeli?"
 date: 2026-11-25T13:25:00+07:00
 kategori: "value &amp; harga"

@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/asus-vivobook-15-vs-ideapad-slim-3-15-baterai-mana-yang-lebih-awet-20261203-4/"
+  - "/perbandingan/asus-vivobook-15-vs-ideapad-slim-3-15-kamera-mana-yang-lebih-bagus-20261207-17/"
 title: "ASUS Vivobook 15 vs IdeaPad Slim 3 15 — Mana yang Performanya Lebih Kencang?"
 date: 2026-11-27T12:00:00+07:00
 kategori: "performa &amp; chipset"

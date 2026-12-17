@@ -1,4 +1,9 @@
 ---
+aliases:
+  - "/perbandingan/infinix-hot-60-pro-vs-tecno-spark-40c-layar-mana-yang-lebih-worth-it-20261202-5/"
+  - "/perbandingan/infinix-hot-60-pro-vs-tecno-spark-40c-layar-mana-yang-lebih-worth-it-20261130-5/"
+  - "/perbandingan/infinix-hot-60-pro-vs-tecno-spark-40c-mana-yang-lebih-worth-dibeli-20261206-18/"
+  - "/perbandingan/infinix-hot-60-pro-vs-tecno-spark-40c-baterai-mana-yang-lebih-awet-20261209-4/"
 title: "Infinix Hot 60 Pro vs Tecno Spark 40C — Kamera Mana yang Lebih Bagus?"
 date: 2026-11-26T08:55:00+07:00
 kategori: "kamera"

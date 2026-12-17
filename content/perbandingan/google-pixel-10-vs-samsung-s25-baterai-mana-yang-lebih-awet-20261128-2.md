@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "/perbandingan/google-pixel-10-vs-samsung-s25-baterai-mana-yang-lebih-awet-20261203-8/"
 title: "Google Pixel 10 vs Samsung S25 — Baterai Mana yang Lebih Awet?"
 date: 2026-11-28T08:33:00+07:00
 kategori: "baterai &amp; daya tahan"

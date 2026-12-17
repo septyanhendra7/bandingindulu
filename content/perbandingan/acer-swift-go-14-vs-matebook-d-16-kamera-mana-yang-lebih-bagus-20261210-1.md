@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/acer-swift-go-14-vs-matebook-d-16-baterai-mana-yang-lebih-awet-20261212-4/"
+  - "/perbandingan/acer-swift-go-14-vs-matebook-d-16-kamera-mana-yang-lebih-bagus-20261211-14/"
 title: "Acer Swift Go 14 vs MateBook D 16 — Kamera Mana yang Lebih Bagus?"
 date: 2026-12-10T00:00:00+07:00
 kategori: "kamera"

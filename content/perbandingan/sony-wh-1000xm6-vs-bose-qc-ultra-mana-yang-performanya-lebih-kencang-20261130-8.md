@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/sony-wh-1000xm6-vs-bose-qc-ultra-mana-yang-lebih-worth-dibeli-20261209-7/"
+  - "/perbandingan/sony-wh-1000xm6-vs-bose-qc-ultra-mana-yang-performanya-lebih-kencang-20261202-8/"
 title: "Sony WH-1000XM6 vs Bose QC Ultra — Mana yang Performanya Lebih Kencang?"
 date: 2026-11-30T00:00:00+07:00
 kategori: "performa &amp; chipset"

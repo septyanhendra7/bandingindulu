@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/infinix-note-50-pro-vs-tecno-camon-40-premier-mana-yang-lebih-worth-dibeli-20261206-6/"
+  - "/perbandingan/infinix-note-50-pro-vs-tecno-camon-40-premier-baterai-mana-yang-lebih-awet-20261203-20/"
 title: "Infinix Note 50 Pro+ vs TECNO Camon 40 Premier — Baterai Mana yang Lebih Awet?"
 date: 2026-11-28T00:00:00+07:00
 kategori: "baterai &amp; daya tahan"

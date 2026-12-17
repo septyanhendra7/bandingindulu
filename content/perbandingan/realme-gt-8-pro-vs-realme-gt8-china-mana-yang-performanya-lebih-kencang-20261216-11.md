@@ -1,4 +1,9 @@
 ---
+aliases:
+  - "/perbandingan/realme-gt-8-pro-vs-realme-gt8-china-layar-mana-yang-lebih-worth-it-20261216-19/"
+  - "/perbandingan/realme-gt-8-pro-vs-realme-gt8-china-mana-yang-lebih-worth-dibeli-20261217-3/"
+  - "/perbandingan/realme-gt-8-pro-vs-realme-gt8-china-baterai-mana-yang-lebih-awet-20261216-14/"
+  - "/perbandingan/realme-gt-8-pro-vs-realme-gt8-china-kamera-mana-yang-lebih-bagus-20261216-16/"
 title: "Realme GT 8 Pro vs Realme GT8 (China) — Mana yang Performanya Lebih Kencang?"
 date: 2026-12-16T15:55:00+07:00
 kategori: "performa & chipset"

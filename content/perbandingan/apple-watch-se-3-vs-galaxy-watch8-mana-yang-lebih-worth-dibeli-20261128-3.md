@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "/perbandingan/apple-watch-se-3-vs-galaxy-watch8-baterai-mana-yang-lebih-awet-20261206-7/"
 title: "Apple Watch SE 3 vs Galaxy Watch8 — Mana yang Lebih Worth Dibeli?"
 date: 2026-11-28T00:00:00+07:00
 kategori: "value &amp; harga"

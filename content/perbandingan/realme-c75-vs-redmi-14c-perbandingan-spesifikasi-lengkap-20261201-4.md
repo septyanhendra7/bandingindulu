@@ -1,4 +1,9 @@
 ---
+aliases:
+  - "/perbandingan/realme-c75-vs-redmi-14c-layar-mana-yang-lebih-worth-it-20261127-7/"
+  - "/perbandingan/realme-c75-vs-redmi-14c-layar-mana-yang-lebih-worth-it-20261208-3/"
+  - "/perbandingan/realme-c75-vs-redmi-14c-baterai-mana-yang-lebih-awet-20261128-10/"
+  - "/perbandingan/realme-c75-vs-redmi-14c-mana-yang-performanya-lebih-kencang-20261205-17/"
 title: "realme C75 vs Redmi 14C — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-01T00:23:00+07:00
 kategori: "spesifikasi lengkap"

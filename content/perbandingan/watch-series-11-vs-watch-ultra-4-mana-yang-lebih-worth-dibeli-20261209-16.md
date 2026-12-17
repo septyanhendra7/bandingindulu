@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/watch-series-11-vs-watch-ultra-4-kamera-mana-yang-lebih-bagus-20261211-8/"
+  - "/perbandingan/watch-series-11-vs-watch-ultra-4-layar-mana-yang-lebih-worth-it-20261210-18/"
 title: "Watch Series 11 vs Watch Ultra 4 — Mana yang Lebih Worth Dibeli?"
 date: 2026-12-09T14:04:00+07:00
 kategori: "value & harga"

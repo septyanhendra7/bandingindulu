@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/airpods-pro-2-vs-sennheiser-mtw4-mana-yang-lebih-worth-dibeli-20261209-9/"
+  - "/perbandingan/airpods-pro-2-vs-sennheiser-mtw4-mana-yang-performanya-lebih-kencang-20261202-10/"
 title: "AirPods Pro 2 vs Sennheiser MTW4 — Mana yang Performanya Lebih Kencang?"
 date: 2026-11-30T00:00:00+07:00
 kategori: "performa &amp; chipset"

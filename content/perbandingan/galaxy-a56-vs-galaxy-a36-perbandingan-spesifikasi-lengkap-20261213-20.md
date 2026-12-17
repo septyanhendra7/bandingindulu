@@ -1,4 +1,10 @@
 ---
+aliases:
+  - "/perbandingan/galaxy-a56-vs-galaxy-a36-kamera-mana-yang-lebih-bagus-20261213-16/"
+  - "/perbandingan/galaxy-a56-vs-galaxy-a36-layar-mana-yang-lebih-worth-it-20261213-17/"
+  - "/perbandingan/galaxy-a56-vs-galaxy-a36-mana-yang-lebih-worth-dibeli-20261213-18/"
+  - "/perbandingan/galaxy-a56-vs-galaxy-a36-mana-yang-performanya-lebih-kencang-20261213-14/"
+  - "/perbandingan/galaxy-a56-vs-galaxy-a36-baterai-mana-yang-lebih-awet-20261213-15/"
 title: "Galaxy A56 vs Galaxy A36 — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-13T00:35:00+07:00
 kategori: "spesifikasi lengkap"

@@ -1,4 +1,10 @@
 ---
+aliases:
+  - "/perbandingan/redmi-note-15-pro-vs-realme-14-pro-baterai-mana-yang-lebih-awet-20261128-16/"
+  - "/perbandingan/redmi-note-15-pro-vs-realme-14-pro-mana-yang-lebih-worth-dibeli-20261128-3/"
+  - "/perbandingan/redmi-note-15-pro-vs-realme-14-pro-kamera-mana-yang-lebih-bagus-20261204-6/"
+  - "/perbandingan/redmi-note-15-pro-vs-realme-14-pro-layar-mana-yang-lebih-worth-it-20261208-19/"
+  - "/perbandingan/redmi-note-15-pro-vs-realme-14-pro-mana-yang-performanya-lebih-kencang-20261127-12/"
 title: "Redmi Note 15 Pro+ vs realme 14 Pro+ — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-01T00:39:00+07:00
 kategori: "spesifikasi lengkap"

@@ -1,4 +1,10 @@
 ---
+aliases:
+  - "/perbandingan/xiaomi-14-vs-xiaomi-15-layar-mana-yang-lebih-worth-it-20261216-12/"
+  - "/perbandingan/xiaomi-14-vs-xiaomi-15-baterai-mana-yang-lebih-awet-20261216-2/"
+  - "/perbandingan/xiaomi-14-vs-xiaomi-15-kamera-mana-yang-lebih-bagus-20261216-9/"
+  - "/perbandingan/xiaomi-14-vs-xiaomi-15-mana-yang-lebih-worth-dibeli-20261216-15/"
+  - "/perbandingan/xiaomi-14-vs-xiaomi-15-mana-yang-performanya-lebih-kencang-20261216-1/"
 title: "Xiaomi 14 vs Xiaomi 15 — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-16T20:38:00+07:00
 kategori: "spesifikasi lengkap"

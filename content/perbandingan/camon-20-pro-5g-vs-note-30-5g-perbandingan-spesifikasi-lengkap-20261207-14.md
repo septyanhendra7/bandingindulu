@@ -1,4 +1,9 @@
 ---
+aliases:
+  - "/perbandingan/camon-20-pro-5g-vs-note-30-5g-kamera-mana-yang-lebih-bagus-20261126-16/"
+  - "/perbandingan/camon-20-pro-5g-vs-note-30-5g-kamera-mana-yang-lebih-bagus-20261126-18/"
+  - "/perbandingan/camon-20-pro-5g-vs-note-30-5g-mana-yang-lebih-worth-dibeli-20261203-1/"
+  - "/perbandingan/camon-20-pro-5g-vs-note-30-5g-layar-mana-yang-lebih-worth-it-20261127-17/"
 title: "Camon 20 Pro 5G vs Note 30 5G — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-07T00:21:00+07:00
 kategori: "spesifikasi lengkap"

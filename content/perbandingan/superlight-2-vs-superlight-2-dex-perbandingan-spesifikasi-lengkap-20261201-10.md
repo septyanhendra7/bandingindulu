@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "/perbandingan/superlight-2-vs-superlight-2-dex-layar-mana-yang-lebih-worth-it-20261208-9/"
 title: "Superlight 2 vs Superlight 2 DEX — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-01T00:29:00+07:00
 kategori: "spesifikasi lengkap"

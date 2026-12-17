@@ -1,4 +1,8 @@
 ---
+aliases:
+  - "/perbandingan/realme-gt-7-vs-poco-f7-pro-kamera-mana-yang-lebih-bagus-20261126-20/"
+  - "/perbandingan/realme-gt-7-vs-poco-f7-pro-layar-mana-yang-lebih-worth-it-20261127-19/"
+  - "/perbandingan/realme-gt-7-vs-poco-f7-pro-mana-yang-lebih-worth-dibeli-20261203-3/"
 title: "realme GT 7 vs POCO F7 Pro — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-07T00:23:00+07:00
 kategori: "spesifikasi lengkap"

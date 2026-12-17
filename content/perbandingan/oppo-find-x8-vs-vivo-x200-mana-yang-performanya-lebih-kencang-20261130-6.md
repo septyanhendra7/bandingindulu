@@ -1,4 +1,8 @@
 ---
+aliases:
+  - "/perbandingan/oppo-find-x8-vs-vivo-x200-mana-yang-performanya-lebih-kencang-20261202-6/"
+  - "/perbandingan/oppo-find-x8-vs-vivo-x200-mana-yang-lebih-worth-dibeli-20261209-5/"
+  - "/perbandingan/oppo-find-x8-vs-vivo-x200-baterai-mana-yang-lebih-awet-20261206-19/"
 title: "OPPO Find X8 vs vivo X200 — Mana yang Performanya Lebih Kencang?"
 date: 2026-11-30T00:00:00+07:00
 kategori: "performa &amp; chipset"

@@ -1,4 +1,9 @@
 ---
+aliases:
+  - "/perbandingan/realme-c61-vs-galaxy-a06-mana-yang-lebih-worth-dibeli-20261203-15/"
+  - "/perbandingan/realme-c61-vs-galaxy-a06-baterai-mana-yang-lebih-awet-20261128-20/"
+  - "/perbandingan/realme-c61-vs-galaxy-a06-baterai-mana-yang-lebih-awet-20261206-1/"
+  - "/perbandingan/realme-c61-vs-galaxy-a06-mana-yang-performanya-lebih-kencang-20261127-12/"
 title: "realme C61 vs Galaxy A06 — Kamera Mana yang Lebih Bagus?"
 date: 2026-11-26T00:12:00+07:00
 kategori: "kamera"

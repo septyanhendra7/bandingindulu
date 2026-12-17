@@ -1,4 +1,8 @@
 ---
+aliases:
+  - "/perbandingan/xiaomi-15t-pro-vs-realme-gt-7-pro-baterai-mana-yang-lebih-awet-20261128-12/"
+  - "/perbandingan/xiaomi-15t-pro-vs-realme-gt-7-pro-mana-yang-performanya-lebih-kencang-20261205-19/"
+  - "/perbandingan/xiaomi-15t-pro-vs-realme-gt-7-pro-layar-mana-yang-lebih-worth-it-20261208-5/"
 title: "Xiaomi 15T Pro vs realme GT 7 Pro — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-01T00:25:00+07:00
 kategori: "spesifikasi lengkap"

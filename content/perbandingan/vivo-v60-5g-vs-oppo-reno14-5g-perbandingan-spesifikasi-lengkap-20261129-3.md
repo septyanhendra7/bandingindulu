@@ -1,4 +1,11 @@
 ---
+aliases:
+  - "/perbandingan/vivo-v60-5g-vs-oppo-reno14-5g-mana-yang-performanya-lebih-kencang-20261127-2/"
+  - "/perbandingan/vivo-v60-5g-vs-oppo-reno14-5g-mana-yang-performanya-lebih-kencang-20261130-19/"
+  - "/perbandingan/vivo-v60-5g-vs-oppo-reno14-5g-layar-mana-yang-lebih-worth-it-20261205-6/"
+  - "/perbandingan/vivo-v60-5g-vs-oppo-reno14-5g-baterai-mana-yang-lebih-awet-20261128-11/"
+  - "/perbandingan/vivo-v60-5g-vs-oppo-reno14-5g-kamera-mana-yang-lebih-bagus-20261129-15/"
+  - "/perbandingan/vivo-v60-5g-vs-oppo-reno14-5g-mana-yang-performanya-lebih-kencang-20261202-19/"
 title: "vivo V60 5G vs OPPO Reno14 5G — Perbandingan Spesifikasi Lengkap"
 date: 2026-11-29T00:23:00+07:00
 kategori: "spesifikasi lengkap"

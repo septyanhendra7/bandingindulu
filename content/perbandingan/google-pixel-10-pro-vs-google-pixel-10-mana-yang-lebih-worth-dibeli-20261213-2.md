@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/google-pixel-10-pro-vs-google-pixel-10-kamera-mana-yang-lebih-bagus-20261213-4/"
+  - "/perbandingan/google-pixel-10-pro-vs-google-pixel-10-mana-yang-performanya-lebih-kencang-20261213-6/"
 title: "Google Pixel 10 Pro vs Google Pixel 10 — Mana yang Lebih Worth Dibeli?"
 date: 2026-12-13T00:22:00+07:00
 kategori: "value & harga"

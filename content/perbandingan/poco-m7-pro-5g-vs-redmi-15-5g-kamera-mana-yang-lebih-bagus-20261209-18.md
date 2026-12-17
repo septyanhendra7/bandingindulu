@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/poco-m7-pro-5g-vs-redmi-15-5g-baterai-mana-yang-lebih-awet-20261210-20/"
+  - "/perbandingan/poco-m7-pro-5g-vs-redmi-15-5g-mana-yang-performanya-lebih-kencang-20261211-10/"
 title: "POCO M7 Pro 5G vs Redmi 15 5G — Kamera Mana yang Lebih Bagus?"
 date: 2026-12-09T14:47:00+07:00
 kategori: "kamera"

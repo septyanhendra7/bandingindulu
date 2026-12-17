@@ -1,4 +1,8 @@
 ---
+aliases:
+  - "/perbandingan/samsung-galaxy-z-fold6-vs-samsung-galaxy-z-fold7-mana-yang-lebih-worth-dibeli-20261214-3/"
+  - "/perbandingan/samsung-galaxy-z-fold6-vs-samsung-galaxy-z-fold7-kamera-mana-yang-lebih-bagus-20261214-1/"
+  - "/perbandingan/samsung-galaxy-z-fold6-vs-samsung-galaxy-z-fold7-layar-mana-yang-lebih-worth-it-20261214-2/"
 title: "Samsung Galaxy Z Fold6 vs Samsung Galaxy Z Fold7 — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-14T00:04:00+07:00
 kategori: "spesifikasi lengkap"

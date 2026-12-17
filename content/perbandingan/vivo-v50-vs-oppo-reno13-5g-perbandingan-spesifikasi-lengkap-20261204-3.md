@@ -1,4 +1,9 @@
 ---
+aliases:
+  - "/perbandingan/vivo-v50-vs-oppo-reno13-5g-mana-yang-lebih-worth-dibeli-20261128-18/"
+  - "/perbandingan/vivo-v50-vs-oppo-reno13-5g-layar-mana-yang-lebih-worth-it-20261127-9/"
+  - "/perbandingan/vivo-v50-vs-oppo-reno13-5g-mana-yang-performanya-lebih-kencang-20261208-16/"
+  - "/perbandingan/vivo-v50-vs-oppo-reno13-5g-kamera-mana-yang-lebih-bagus-20261201-17/"
 title: "vivo V50 vs OPPO Reno13 5G — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-04T00:18:00+07:00
 kategori: "spesifikasi lengkap"

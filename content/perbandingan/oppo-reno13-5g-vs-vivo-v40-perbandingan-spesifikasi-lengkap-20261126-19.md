@@ -1,4 +1,10 @@
 ---
+aliases:
+  - "/perbandingan/oppo-reno13-5g-vs-vivo-v40-kamera-mana-yang-lebih-bagus-20261123-7/"
+  - "/perbandingan/oppo-reno13-5g-vs-vivo-v40-mana-yang-performanya-lebih-kencang-20261124-5/"
+  - "/perbandingan/oppo-reno13-5g-vs-vivo-v40/"
+  - "/perbandingan/oppo-reno13-5g-vs-vivo-v40-perbandingan-spesifikasi-lengkap-20261204-13/"
+  - "/perbandingan/oppo-reno13-5g-vs-vivo-v40-kamera-mana-yang-lebih-bagus-20261126-3/"
 title: "OPPO Reno13 5G vs vivo V40 — Perbandingan Spesifikasi Lengkap"
 date: 2026-11-26T00:19:00+07:00
 kategori: "spesifikasi lengkap"

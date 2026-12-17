@@ -1,4 +1,12 @@
 ---
+aliases:
+  - "/perbandingan/realme-c75-vs-oppo-a3x-kamera-mana-yang-lebih-bagus-20261123-5/"
+  - "/perbandingan/realme-c75-vs-oppo-a3x-layar-mana-yang-lebih-worth-it-20261127-11/"
+  - "/perbandingan/realme-c75-vs-oppo-a3x-baterai-mana-yang-lebih-awet-20261203-14/"
+  - "/perbandingan/realme-c75-vs-oppo-a3x-mana-yang-lebih-worth-dibeli-20261128-19/"
+  - "/perbandingan/realme-c75-vs-oppo-a3x-mana-yang-performanya-lebih-kencang-20261124-3/"
+  - "/perbandingan/realme-c75-vs-oppo-a3x-baterai-mana-yang-lebih-awet-20261125-20/"
+  - "/perbandingan/realme-c75-vs-oppo-a3x/"
 title: "realme C75 vs OPPO A3x — Perbandingan Spesifikasi Lengkap"
 date: 2026-11-26T00:11:00+07:00
 kategori: "spesifikasi lengkap"

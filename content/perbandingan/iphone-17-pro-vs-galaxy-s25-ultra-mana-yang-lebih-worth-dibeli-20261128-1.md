@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/iphone-17-pro-vs-galaxy-s25-ultra-mana-yang-lebih-worth-dibeli-20261203-19/"
+  - "/perbandingan/iphone-17-pro-vs-galaxy-s25-ultra-baterai-mana-yang-lebih-awet-20261206-5/"
 title: "iPhone 17 Pro vs Galaxy S25 Ultra — Mana yang Lebih Worth Dibeli?"
 date: 2026-11-28T00:00:00+07:00
 kategori: "value &amp; harga"

@@ -1,4 +1,8 @@
 ---
+aliases:
+  - "/perbandingan/ipad-11-vs-xiaomi-pad-7-layar-mana-yang-lebih-worth-it-20261212-20/"
+  - "/perbandingan/ipad-11-vs-xiaomi-pad-7-mana-yang-lebih-worth-dibeli-20261210-17/"
+  - "/perbandingan/ipad-11-vs-xiaomi-pad-7-layar-mana-yang-lebih-worth-it-20261211-7/"
 title: "iPad 11 vs Xiaomi Pad 7 — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-09T13:31:00+07:00
 kategori: "spesifikasi lengkap"

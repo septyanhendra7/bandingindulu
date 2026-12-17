@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/galaxy-buds3-vs-redmi-buds-6-pro-kamera-mana-yang-lebih-bagus-20261204-18/"
+  - "/perbandingan/galaxy-buds3-vs-redmi-buds-6-pro-perbandingan-spesifikasi-lengkap-20261207-4/"
 title: "Galaxy Buds3 vs Redmi Buds 6 Pro — Perbandingan Spesifikasi Lengkap"
 date: 2026-11-26T11:20:00+07:00
 kategori: "spesifikasi lengkap"

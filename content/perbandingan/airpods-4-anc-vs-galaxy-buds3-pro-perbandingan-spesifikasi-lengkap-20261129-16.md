@@ -1,4 +1,11 @@
 ---
+aliases:
+  - "/perbandingan/airpods-4-anc-vs-galaxy-buds3-pro-layar-mana-yang-lebih-worth-it-20261202-20/"
+  - "/perbandingan/airpods-4-anc-vs-galaxy-buds3-pro-layar-mana-yang-lebih-worth-it-20261130-20/"
+  - "/perbandingan/airpods-4-anc-vs-galaxy-buds3-pro-kamera-mana-yang-lebih-bagus-20261129-4/"
+  - "/perbandingan/airpods-4-anc-vs-galaxy-buds3-pro-mana-yang-performanya-lebih-kencang-20261205-7/"
+  - "/perbandingan/airpods-4-anc-vs-galaxy-buds3-pro-mana-yang-lebih-worth-dibeli-20261128-12/"
+  - "/perbandingan/airpods-4-anc-vs-galaxy-buds3-pro-layar-mana-yang-lebih-worth-it-20261127-3/"
 title: "AirPods 4 ANC vs Galaxy Buds3 Pro — Perbandingan Spesifikasi Lengkap"
 date: 2026-11-29T00:36:00+07:00
 kategori: "spesifikasi lengkap"

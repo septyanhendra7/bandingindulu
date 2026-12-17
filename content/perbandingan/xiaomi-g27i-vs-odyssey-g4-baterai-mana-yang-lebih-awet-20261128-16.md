@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "/perbandingan/xiaomi-g27i-vs-odyssey-g4-mana-yang-lebih-worth-dibeli-20261206-10/"
 title: "Xiaomi G27i vs Odyssey G4 — Baterai Mana yang Lebih Awet?"
 date: 2026-11-28T10:19:00+07:00
 kategori: "baterai &amp; daya tahan"

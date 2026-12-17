@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "/perbandingan/oneplus-13-vs-galaxy-s25-kamera-mana-yang-lebih-bagus-20261207-19/"
 title: "OnePlus 13 vs Galaxy S25+ — Baterai Mana yang Lebih Awet?"
 date: 2026-12-03T00:00:00+07:00
 kategori: "baterai &amp; daya tahan"

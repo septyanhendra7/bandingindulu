@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "/perbandingan/galaxy-watch8-vs-watch8-classic-mana-yang-performanya-lebih-kencang-20261212-11/"
 title: "Galaxy Watch8 vs Watch8 Classic — Baterai Mana yang Lebih Awet?"
 date: 2026-12-10T00:14:00+07:00
 kategori: "baterai & daya tahan"

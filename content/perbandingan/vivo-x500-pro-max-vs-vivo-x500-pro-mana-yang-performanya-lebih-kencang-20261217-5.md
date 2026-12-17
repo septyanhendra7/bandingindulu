@@ -1,4 +1,8 @@
 ---
+aliases:
+  - "/perbandingan/vivo-x500-pro-max-vs-vivo-x500-pro-layar-mana-yang-lebih-worth-it-20261217-8/"
+  - "/perbandingan/vivo-x500-pro-max-vs-vivo-x500-pro-kamera-mana-yang-lebih-bagus-20261217-7/"
+  - "/perbandingan/vivo-x500-pro-max-vs-vivo-x500-pro-baterai-mana-yang-lebih-awet-20261217-6/"
 title: "vivo X500 Pro Max vs vivo X500 Pro — Mana yang Performanya Lebih Kencang?"
 date: 2026-12-17T11:29:00+07:00
 kategori: "performa & chipset"

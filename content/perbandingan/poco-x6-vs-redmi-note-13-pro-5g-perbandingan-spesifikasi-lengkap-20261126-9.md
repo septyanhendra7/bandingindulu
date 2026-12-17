@@ -1,4 +1,12 @@
 ---
+aliases:
+  - "/perbandingan/poco-x6-vs-redmi-note-13-pro-5g-kamera-mana-yang-lebih-bagus-20261123-3/"
+  - "/perbandingan/poco-x6-vs-redmi-note-13-pro-5g-baterai-mana-yang-lebih-awet-20261203-12/"
+  - "/perbandingan/poco-x6-vs-redmi-note-13-pro-5g-baterai-mana-yang-lebih-awet-20261125-18/"
+  - "/perbandingan/poco-x6-vs-redmi-note-13-pro-5g/"
+  - "/perbandingan/poco-x6-vs-redmi-note-13-pro-5g-layar-mana-yang-lebih-worth-it-20261127-9/"
+  - "/perbandingan/poco-x6-vs-redmi-note-13-pro-5g-mana-yang-performanya-lebih-kencang-20261124-1/"
+  - "/perbandingan/poco-x6-vs-redmi-note-13-pro-5g-mana-yang-lebih-worth-dibeli-20261128-17/"
 title: "POCO X6 vs Redmi Note 13 Pro 5G — Perbandingan Spesifikasi Lengkap"
 date: 2026-11-26T00:09:00+07:00
 kategori: "spesifikasi lengkap"

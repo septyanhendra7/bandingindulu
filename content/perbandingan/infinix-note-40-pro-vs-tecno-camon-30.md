@@ -1,4 +1,11 @@
 ---
+aliases:
+  - "/perbandingan/infinix-note-40-pro-vs-tecno-camon-30-layar-mana-yang-lebih-worth-it-20261205-12/"
+  - "/perbandingan/infinix-note-40-pro-vs-tecno-camon-30-kamera-mana-yang-lebih-bagus-20261123-9/"
+  - "/perbandingan/infinix-note-40-pro-vs-tecno-camon-30-mana-yang-lebih-worth-dibeli-20261125-6/"
+  - "/perbandingan/infinix-note-40-pro-vs-tecno-camon-30-mana-yang-lebih-worth-dibeli-20261128-5/"
+  - "/perbandingan/infinix-note-40-pro-vs-tecno-camon-30-mana-yang-performanya-lebih-kencang-20261124-7/"
+  - "/perbandingan/infinix-note-40-pro-vs-tecno-camon-30-mana-yang-performanya-lebih-kencang-20261127-2/"
 title: "Infinix Note 40 Pro vs Tecno Camon 30"
 date: 2026-11-22
 kategori: "BandinginDulu · sebelum beli"

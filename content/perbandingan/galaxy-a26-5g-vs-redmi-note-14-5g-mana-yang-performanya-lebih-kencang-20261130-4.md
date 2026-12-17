@@ -1,4 +1,8 @@
 ---
+aliases:
+  - "/perbandingan/galaxy-a26-5g-vs-redmi-note-14-5g-mana-yang-performanya-lebih-kencang-20261202-4/"
+  - "/perbandingan/galaxy-a26-5g-vs-redmi-note-14-5g-mana-yang-lebih-worth-dibeli-20261209-3/"
+  - "/perbandingan/galaxy-a26-5g-vs-redmi-note-14-5g-baterai-mana-yang-lebih-awet-20261206-17/"
 title: "Galaxy A26 5G vs Redmi Note 14 5G — Mana yang Performanya Lebih Kencang?"
 date: 2026-11-30T00:00:00+07:00
 kategori: "performa &amp; chipset"

@@ -1,4 +1,11 @@
 ---
+aliases:
+  - "/perbandingan/galaxy-a36-5g-vs-galaxy-a26-5g-mana-yang-performanya-lebih-kencang-20261127-18/"
+  - "/perbandingan/galaxy-a36-5g-vs-galaxy-a26-5g-baterai-mana-yang-lebih-awet-20261128-15/"
+  - "/perbandingan/galaxy-a36-5g-vs-galaxy-a26-5g-mana-yang-performanya-lebih-kencang-20261127-6/"
+  - "/perbandingan/galaxy-a36-5g-vs-galaxy-a26-5g-layar-mana-yang-lebih-worth-it-20261208-13/"
+  - "/perbandingan/galaxy-a36-5g-vs-galaxy-a26-5g-baterai-mana-yang-lebih-awet-20261125-3/"
+  - "/perbandingan/galaxy-a36-5g-vs-galaxy-a26-5g/"
 title: "Galaxy A36 5G vs Galaxy A26 5G — Perbandingan Spesifikasi Lengkap"
 date: 2026-12-01T00:33:00+07:00
 kategori: "spesifikasi lengkap"

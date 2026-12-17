@@ -1,4 +1,12 @@
 ---
+aliases:
+  - "/perbandingan/galaxy-a56-5g-vs-galaxy-a36-5g-mana-yang-lebih-worth-dibeli-20261203-13/"
+  - "/perbandingan/galaxy-a56-5g-vs-galaxy-a36-5g-mana-yang-lebih-worth-dibeli-20261125-19/"
+  - "/perbandingan/galaxy-a56-5g-vs-galaxy-a36-5g-kamera-mana-yang-lebih-bagus-20261126-10/"
+  - "/perbandingan/galaxy-a56-5g-vs-galaxy-a36-5g/"
+  - "/perbandingan/galaxy-a56-5g-vs-galaxy-a36-5g-baterai-mana-yang-lebih-awet-20261128-18/"
+  - "/perbandingan/galaxy-a56-5g-vs-galaxy-a36-5g-mana-yang-performanya-lebih-kencang-20261127-10/"
+  - "/perbandingan/galaxy-a56-5g-vs-galaxy-a36-5g-layar-mana-yang-lebih-worth-it-20261124-2/"
 title: "Galaxy A56 5G vs Galaxy A36 5G — Perbandingan Spesifikasi Lengkap"
 date: 2026-11-23T11:55:00+07:00
 kategori: "spesifikasi lengkap"

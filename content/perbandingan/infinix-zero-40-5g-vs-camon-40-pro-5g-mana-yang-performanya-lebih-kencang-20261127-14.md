@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/infinix-zero-40-5g-vs-camon-40-pro-5g-baterai-mana-yang-lebih-awet-20261206-3/"
+  - "/perbandingan/infinix-zero-40-5g-vs-camon-40-pro-5g-mana-yang-lebih-worth-dibeli-20261203-17/"
 title: "Infinix Zero 40 5G vs Camon 40 Pro 5G — Mana yang Performanya Lebih Kencang?"
 date: 2026-11-27T00:44:00+07:00
 kategori: "performa &amp; chipset"

@@ -1,4 +1,10 @@
 ---
+aliases:
+  - "/perbandingan/realme-13-5g-vs-oppo-reno12-5g-kamera-mana-yang-lebih-bagus-20261207-13/"
+  - "/perbandingan/realme-13-5g-vs-oppo-reno12-5g-perbandingan-spesifikasi-lengkap-20261126-17/"
+  - "/perbandingan/realme-13-5g-vs-oppo-reno12-5g-mana-yang-performanya-lebih-kencang-20261127-16/"
+  - "/perbandingan/realme-13-5g-vs-oppo-reno12-5g-layar-mana-yang-lebih-worth-it-20261124-14/"
+  - "/perbandingan/realme-13-5g-vs-oppo-reno12-5g/"
 title: "realme 13+ 5G vs OPPO Reno12 5G — Perbandingan Spesifikasi Lengkap"
 date: 2026-11-26T00:15:00+07:00
 kategori: "spesifikasi lengkap"

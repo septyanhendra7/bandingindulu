@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/perbandingan/acer-aspire-5-vs-ideapad-slim-3-15-baterai-mana-yang-lebih-awet-20261211-9/"
+  - "/perbandingan/acer-aspire-5-vs-ideapad-slim-3-15-kamera-mana-yang-lebih-bagus-20261210-19/"
 title: "Acer Aspire 5 vs IdeaPad Slim 3 15 — Layar Mana yang Lebih Worth It?"
 date: 2026-12-09T14:22:00+07:00
 kategori: "layar & display"
