@@ -6,7 +6,7 @@ produk_a: "Samsung Galaxy Tab S10 FE"
 produk_b: "Xiaomi Pad 7 Pro"
 img_a: "/bandingindulu/img/mm343-a-samsung-galaxy-tab-s10-fe.png"
 img_b: "/bandingindulu/img/mm343-b-xiaomi-pad-7-pro.png"
-description: "Layar 10,9&quot; vs 11,2&quot;; Exynos 1580 vs Snap 8s Gen 3, cas 45W vs 67W."
+description: "Layar 10,9\" vs 11,2\"; Exynos 1580 vs Snap 8s Gen 3, cas 45W vs 67W."
 sumber: "nanoreview, kimovil"
 ---
 

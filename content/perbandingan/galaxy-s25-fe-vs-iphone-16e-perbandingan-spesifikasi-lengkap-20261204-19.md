@@ -6,7 +6,7 @@ produk_a: "Galaxy S25 FE"
 produk_b: "iPhone 16e"
 img_a: "/bandingindulu/img/galaxy-s25-fe-mm57-a.png"
 img_b: "/bandingindulu/img/iphone16e-mm57-b.png"
-description: "Dua pilihan &quot;flagship murah&quot;. Kami bedah dari spesifikasi resmi Samsung dan Apple."
+description: "Dua pilihan \"flagship murah\". Kami bedah dari spesifikasi resmi Samsung dan Apple."
 sumber: "nanoreview, kimovil"
 ---
 

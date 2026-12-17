@@ -6,7 +6,7 @@ produk_a: "Sony Xperia 1 VII"
 produk_b: "Sony Xperia 10 VII"
 img_a: "/bandingindulu/img/sonyxperia1vii-mm371-a.png"
 img_b: "/bandingindulu/img/sonyxperia10vii-mm371-b.png"
-description: "Layar 6,5&quot; vs 6,1&quot;; bobot 197g vs 168g; sama 5000mAh."
+description: "Layar 6,5\" vs 6,1\"; bobot 197g vs 168g; sama 5000mAh."
 sumber: "nanoreview, kimovil"
 ---
 

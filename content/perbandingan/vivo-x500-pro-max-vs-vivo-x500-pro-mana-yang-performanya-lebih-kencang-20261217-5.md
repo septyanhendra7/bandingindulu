@@ -6,7 +6,7 @@ produk_a: "vivo X500 Pro Max"
 produk_b: "vivo X500 Pro"
 img_a: "/bandingindulu/img/mm399-a-vivo-x500-pro-max.png"
 img_b: "/bandingindulu/img/mm399-b-vivo-x500-pro.png"
-description: "Layar 6,85&quot; vs 6,36&quot;; baterai 6750 vs 5300mAh; tele 200MP vs 64MP."
+description: "Layar 6,85\" vs 6,36\"; baterai 6750 vs 5300mAh; tele 200MP vs 64MP."
 sumber: "nanoreview, kimovil"
 ---
 

@@ -6,7 +6,7 @@ produk_a: "Google Pixel 10"
 produk_b: "Samsung Galaxy S25 FE"
 img_a: "/bandingindulu/img/google-pixel-10-mm325-a.png"
 img_b: "/bandingindulu/img/samsung-galaxy-s25-fe-mm325-b.png"
-description: "Layar 6,3&quot; vs 6,7&quot;; telefoto 5x vs 3x."
+description: "Layar 6,3\" vs 6,7\"; telefoto 5x vs 3x."
 sumber: "nanoreview, kimovil"
 ---
 

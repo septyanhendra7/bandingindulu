@@ -6,7 +6,7 @@ produk_a: "Samsung Galaxy A35 5G"
 produk_b: "Samsung Galaxy A55 5G"
 img_a: "/bandingindulu/img/mm332-a-samsung-galaxy-a35-5g.png"
 img_b: "/bandingindulu/img/mm332-b-samsung-galaxy-a55.png"
-description: "Layar 6,6&quot; vs 6,6&quot;; Exynos 1380 vs Exynos 1480, cas 25W vs 25W."
+description: "Layar 6,6\" vs 6,6\"; Exynos 1380 vs Exynos 1480, cas 25W vs 25W."
 sumber: "nanoreview, kimovil"
 ---
 

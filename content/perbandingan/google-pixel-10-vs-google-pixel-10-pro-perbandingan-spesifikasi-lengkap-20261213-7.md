@@ -6,7 +6,7 @@ produk_a: "Google Pixel 10"
 produk_b: "Google Pixel 10 Pro"
 img_a: "/bandingindulu/img/mm327-a-google-pixel-10.png"
 img_b: "/bandingindulu/img/mm327-b-google-pixel-10-pro.png"
-description: "Layar 6,3&quot; 120Hz sama; Pro naik ke 16GB RAM dan tiga kamera 48MP."
+description: "Layar 6,3\" 120Hz sama; Pro naik ke 16GB RAM dan tiga kamera 48MP."
 sumber: "nanoreview, kimovil"
 ---
 

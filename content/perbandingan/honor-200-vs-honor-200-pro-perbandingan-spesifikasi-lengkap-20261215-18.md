@@ -6,7 +6,7 @@ produk_a: "Honor 200"
 produk_b: "Honor 200 Pro"
 img_a: "/bandingindulu/img/mm347-a-honor-200.png"
 img_b: "/bandingindulu/img/mm347-b-honor-200-pro.png"
-description: "Layar 6,7&quot; vs 6,78&quot;; Snap 7 Gen 3 vs Snap 8s Gen 3, cas 100W vs 100W."
+description: "Layar 6,7\" vs 6,78\"; Snap 7 Gen 3 vs Snap 8s Gen 3, cas 100W vs 100W."
 sumber: "nanoreview, kimovil"
 ---
 

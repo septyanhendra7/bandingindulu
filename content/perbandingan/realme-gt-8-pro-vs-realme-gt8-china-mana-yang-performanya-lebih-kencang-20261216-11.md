@@ -6,7 +6,7 @@ produk_a: "Realme GT 8 Pro"
 produk_b: "Realme GT8 (China)"
 img_a: "/bandingindulu/img/realmegt8pro-mm372-a.png"
 img_b: "/bandingindulu/img/realmegt8-mm372-b.png"
-description: "Layar 6,79&quot; sama; tele 200MP vs 50MP; cas 120W vs 100W."
+description: "Layar 6,79\" sama; tele 200MP vs 50MP; cas 120W vs 100W."
 sumber: "nanoreview, kimovil"
 ---
 

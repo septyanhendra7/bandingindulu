@@ -6,7 +6,7 @@ produk_a: "Samsung Galaxy A55 5G"
 produk_b: "Samsung Galaxy A56 5G"
 img_a: "/bandingindulu/img/mm331-a-samsung-galaxy-a55.png"
 img_b: "/bandingindulu/img/mm331-b-samsung-galaxy-a56-5g.png"
-description: "Layar 6,6&quot; vs 6,7&quot;; Exynos 1480 vs Exynos 1580, cas 25W vs 45W."
+description: "Layar 6,6\" vs 6,7\"; Exynos 1480 vs Exynos 1580, cas 25W vs 45W."
 sumber: "nanoreview, kimovil"
 ---
 

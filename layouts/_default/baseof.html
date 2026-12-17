@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ .Site.Language.Lang | default "id" }}">
+<html lang="id">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -12,6 +12,56 @@
   <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
   <meta property="og:url" content="{{ .Permalink }}">
   <meta name="twitter:card" content="summary_large_image">
+  {{- $ogImg := cond .IsPage (absURL (strings.TrimPrefix "/bandingindulu/" (or .Params.img_a "logo-bd.png"))) (absURL "logo-bd.png") }}
+  <meta property="og:image" content="{{ $ogImg }}">
+  <meta property="og:image:alt" content="{{ if .IsPage }}{{ .Title }}{{ else }}BandinginDulu{{ end }}">
+  <meta property="og:site_name" content="BandinginDulu">
+  <meta property="og:locale" content="id_ID">
+  <meta name="twitter:image" content="{{ $ogImg }}">
+  {{- /* Structured data: Article + BreadcrumbList untuk halaman artikel,
+         WebSite + Organization untuk beranda. */ -}}
+  {{ if .IsPage }}
+  <script type="application/ld+json">
+  {{ dict
+    "@context" "https://schema.org"
+    "@type" "Article"
+    "headline" .Title
+    "description" (or .Description .Site.Params.description)
+    "datePublished" (.Date.Format "2006-01-02T15:04:05+07:00")
+    "dateModified" (.Lastmod.Format "2006-01-02T15:04:05+07:00")
+    "inLanguage" "id-ID"
+    "mainEntityOfPage" (dict "@type" "WebPage" "@id" .Permalink)
+    "image" (slice (absURL (strings.TrimPrefix "/bandingindulu/" .Params.img_a)))
+    "author" (dict "@type" "Organization" "name" "BandinginDulu" "url" .Site.Home.Permalink)
+    "publisher" (dict "@type" "Organization" "name" "BandinginDulu" "url" .Site.Home.Permalink)
+    "isAccessibleForFree" true
+  | jsonify (dict "indent" "  ") | safeJS }}
+  </script>
+  <script type="application/ld+json">
+  {{ dict
+    "@context" "https://schema.org"
+    "@type" "BreadcrumbList"
+    "itemListElement" (slice
+      (dict "@type" "ListItem" "position" 1 "name" "Beranda" "item" .Site.Home.Permalink)
+      (dict "@type" "ListItem" "position" 2 "name" "Perbandingan" "item" (absURL "perbandingan/"))
+      (dict "@type" "ListItem" "position" 3 "name" .Title "item" .Permalink)
+    )
+  | jsonify (dict "indent" "  ") | safeJS }}
+  </script>
+  {{ else }}
+  <script type="application/ld+json">
+  {{ dict
+    "@context" "https://schema.org"
+    "@type" "WebSite"
+    "name" "BandinginDulu"
+    "alternateName" "Bandingin Dulu"
+    "url" .Site.Home.Permalink
+    "description" .Site.Params.description
+    "inLanguage" "id-ID"
+    "publisher" (dict "@type" "Organization" "name" "BandinginDulu" "url" .Site.Home.Permalink)
+  | jsonify (dict "indent" "  ") | safeJS }}
+  </script>
+  {{ end }}
   <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
   <script>
     (function(){var t=localStorage.getItem('theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme:dark)').matches)){document.documentElement.classList.add('dark')}})();

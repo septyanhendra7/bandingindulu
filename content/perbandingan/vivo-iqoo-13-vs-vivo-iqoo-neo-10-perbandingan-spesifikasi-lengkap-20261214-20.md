@@ -6,7 +6,7 @@ produk_a: "vivo iQOO 13"
 produk_b: "vivo iQOO Neo 10"
 img_a: "/bandingindulu/img/mm346-a-vivo-iqoo-13.png"
 img_b: "/bandingindulu/img/mm346-b-vivo-iqoo-neo-10.png"
-description: "Layar 6,82&quot; vs 6,78&quot;; Snap 8 Elite vs Snap 8s Gen 4, cas 120W vs 120W."
+description: "Layar 6,82\" vs 6,78\"; Snap 8 Elite vs Snap 8s Gen 4, cas 120W vs 120W."
 sumber: "nanoreview, kimovil"
 ---
 

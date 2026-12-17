@@ -6,7 +6,7 @@ produk_a: "Galaxy A56"
 produk_b: "Galaxy A36"
 img_a: "/bandingindulu/img/mm329-a-samsung-galaxy-a56.png"
 img_b: "/bandingindulu/img/mm329-b-samsung-galaxy-a36.png"
-description: "Layar 6,7&quot; 120Hz sama; Exynos 1580 vs Snapdragon 6 Gen 3."
+description: "Layar 6,7\" 120Hz sama; Exynos 1580 vs Snapdragon 6 Gen 3."
 sumber: "nanoreview, kimovil"
 ---
 

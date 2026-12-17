@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://septyanhendra7.github.io/bandingindulu/sitemap.xml

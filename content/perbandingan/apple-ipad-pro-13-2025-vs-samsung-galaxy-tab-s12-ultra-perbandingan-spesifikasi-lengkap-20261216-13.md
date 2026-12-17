@@ -6,7 +6,7 @@ produk_a: "Apple iPad Pro 13 (2025)"
 produk_b: "Samsung Galaxy Tab S12 Ultra"
 img_a: "/bandingindulu/img/ipad-pro-13-m5-mm385-a.png"
 img_b: "/bandingindulu/img/galaxy-tab-s12-ultra-mm385-b.png"
-description: "Layar 13,0&quot; vs 14,6&quot;; baterai 10290 vs 11600mAh."
+description: "Layar 13,0\" vs 14,6\"; baterai 10290 vs 11600mAh."
 sumber: "nanoreview, kimovil"
 ---
 

@@ -6,7 +6,7 @@ produk_a: "Redmi Note 14"
 produk_b: "realme Note 60"
 img_a: "/bandingindulu/img/redmi-note14-a.jpg"
 img_b: "/bandingindulu/img/realme-note60-a.png"
-description: "Dua HP &quot;Note&quot; kelas awal. Kami bedah dari spesifikasi resmi Xiaomi dan realme."
+description: "Dua HP \"Note\" kelas awal. Kami bedah dari spesifikasi resmi Xiaomi dan realme."
 sumber: "nanoreview, kimovil"
 ---
 

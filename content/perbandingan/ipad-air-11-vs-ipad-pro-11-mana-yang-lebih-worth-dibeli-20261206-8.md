@@ -1,9 +1,9 @@
 ---
-title: "iPad Air 11&quot; vs iPad Pro 11&quot; — Mana yang Lebih Worth Dibeli?"
+title: "iPad Air 11\" vs iPad Pro 11\" — Mana yang Lebih Worth Dibeli?"
 date: 2026-12-06T00:14:00+07:00
 kategori: "value &amp; harga"
-produk_a: "iPad Air 11&quot;"
-produk_b: "iPad Pro 11&quot;"
+produk_a: "iPad Air 11\""
+produk_b: "iPad Pro 11\""
 img_a: "/bandingindulu/img/ipad-air-11-mm77-a.png"
 img_b: "/bandingindulu/img/ipad-pro-11-mm77-b.png"
 description: "Sama-sama 11 inci, beda chip dan panel layar. Kami bedah dari spesifikasi resmi Apple."

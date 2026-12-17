@@ -6,7 +6,7 @@ produk_a: "Samsung Galaxy Z Fold6"
 produk_b: "Samsung Galaxy Z Fold7"
 img_a: "/bandingindulu/img/mm342-a-samsung-galaxy-z-fold6.png"
 img_b: "/bandingindulu/img/mm342-b-samsung-galaxy-z-fold7.png"
-description: "Layar 7,6&quot; vs 8&quot;; Snap 8 Gen 3 vs Snap 8 Elite, cas 25W vs 25W."
+description: "Layar 7,6\" vs 8\"; Snap 8 Gen 3 vs Snap 8 Elite, cas 25W vs 25W."
 sumber: "nanoreview, kimovil"
 ---
 

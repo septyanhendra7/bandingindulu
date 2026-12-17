@@ -6,7 +6,7 @@ produk_a: "Oppo Find X10 Pro Max"
 produk_b: "Oppo Find X10"
 img_a: "/bandingindulu/img/mm398-a-oppo-find-x10-pro-max.png"
 img_b: "/bandingindulu/img/mm398-b-oppo-find-x10.png"
-description: "Layar 6,78&quot; vs 6,59&quot;; ultrawide 200MP vs 50MP; bobot 233 vs 216g."
+description: "Layar 6,78\" vs 6,59\"; ultrawide 200MP vs 50MP; bobot 233 vs 216g."
 sumber: "nanoreview, kimovil"
 ---
 

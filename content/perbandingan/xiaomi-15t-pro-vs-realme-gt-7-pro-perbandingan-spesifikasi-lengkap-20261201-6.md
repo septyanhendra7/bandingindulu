@@ -6,7 +6,7 @@ produk_a: "Xiaomi 15T Pro"
 produk_b: "realme GT 7 Pro"
 img_a: "/bandingindulu/img/xiaomi-15t-pro-mm58-a.png"
 img_b: "/bandingindulu/img/realme-gt7-pro-mm58-b.png"
-description: "Dua &quot;flagship killer&quot; 2025. Kami bedah dari spesifikasi resmi Xiaomi dan realme."
+description: "Dua \"flagship killer\" 2025. Kami bedah dari spesifikasi resmi Xiaomi dan realme."
 sumber: "nanoreview, kimovil"
 ---
 

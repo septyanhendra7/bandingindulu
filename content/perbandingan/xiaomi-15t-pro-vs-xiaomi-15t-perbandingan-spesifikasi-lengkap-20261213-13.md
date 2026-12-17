@@ -6,7 +6,7 @@ produk_a: "Xiaomi 15T Pro"
 produk_b: "Xiaomi 15T"
 img_a: "/bandingindulu/img/mm328-a-xiaomi-15t-pro.png"
 img_b: "/bandingindulu/img/mm328-b-xiaomi-15t.png"
-description: "Layar 6,83&quot; 144Hz vs 120Hz; 9400+ vs 8400 Ultra, cas 90W vs 67W."
+description: "Layar 6,83\" 144Hz vs 120Hz; 9400+ vs 8400 Ultra, cas 90W vs 67W."
 sumber: "nanoreview, kimovil"
 ---
 
